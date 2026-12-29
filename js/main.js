@@ -2,13 +2,20 @@
    ROSMARI VARELA — 2027 PORTFOLIO (Vanilla JS sencillo y comentado)
    1. Cambio Light / Dark mode guardado en localStorage
    2. Cambio de idioma ES / EN básico (usa atributos data-en / data-es)
-   3. Copiar email al portapapeles en Contact
-   4. Resaltado automático de la sección activa en el índice (TOC)
+   3. Mini-CMS conectado a Google Sheets (CSV publicado en la web)
+   4. Copiar email al portapapeles en Contact (sin abrir Gmail)
+   5. Resaltado automático de la sección activa en el índice (TOC)
    ========================================================================== */
+
+// Pega aquí tu enlace público CSV de Google Sheets cuando le des a:
+// Archivo -> Compartir -> Publicar en la web -> Hoja "Copy" -> Valores separados por comas (.csv)
+const SHEETS_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRMurl1ITTRI1U5hzNgG-iJgDhwwwXtqVagHCWNScJBL8cA9Aw478_2Az5DgsCOKTbx-bJQmYYqMV7_/pub?gid=0&single=true&output=csv";
+const COPY_CACHE_KEY = "rv-sheets-copy-v1";
 
 document.addEventListener("DOMContentLoaded", () => {
   initTheme();
   initLanguage();
+  initSheetsCopy();
   initCopyButtons();
   initScrollSpy();
 });
@@ -81,7 +88,116 @@ function applyLanguage(lang) {
 }
 
 /* --------------------------------------------------------------------------
-   3. COPIAR EMAIL EN CONTACT (solo copia al portapapeles, nunca abre Gmail)
+   3. GOOGLE SHEETS MINI-CMS (actualiza textos sin git commit)
+   -------------------------------------------------------------------------- */
+function parseCSV(text) {
+  const rows = [];
+  let row = [];
+  let cell = "";
+  let inQuotes = false;
+
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (inQuotes) {
+      if (ch === '"') {
+        if (text[i + 1] === '"') {
+          cell += '"';
+          i++;
+        } else {
+          inQuotes = false;
+        }
+      } else {
+        cell += ch;
+      }
+    } else if (ch === '"') {
+      inQuotes = true;
+    } else if (ch === ",") {
+      row.push(cell);
+      cell = "";
+    } else if (ch === "\r") {
+      if (text[i + 1] === "\n") i++;
+      row.push(cell);
+      rows.push(row);
+      row = [];
+      cell = "";
+    } else if (ch === "\n") {
+      row.push(cell);
+      rows.push(row);
+      row = [];
+      cell = "";
+    } else {
+      cell += ch;
+    }
+  }
+  if (cell.length > 0 || row.length > 0) {
+    row.push(cell);
+    rows.push(row);
+  }
+  return rows;
+}
+
+function csvToCopyMap(csvText) {
+  const rows = parseCSV(csvText);
+  if (rows.length < 2) return null;
+
+  const header = rows[0].map((h) => h.trim().toLowerCase());
+  const idIdx = header.indexOf("id");
+  const enIdx = header.indexOf("en");
+  const esIdx = header.indexOf("es");
+  if (idIdx === -1 || enIdx === -1 || esIdx === -1) return null;
+
+  const map = {};
+  for (let i = 1; i < rows.length; i++) {
+    const r = rows[i];
+    const id = (r[idIdx] || "").trim();
+    if (!id) continue;
+    map[id] = {
+      en: r[enIdx] !== undefined ? r[enIdx] : "",
+      es: r[esIdx] !== undefined ? r[esIdx] : "",
+    };
+  }
+  return map;
+}
+
+function applyCopyMap(map) {
+  if (!map || typeof map !== "object") return;
+  document.querySelectorAll("[data-copy-id]").forEach((el) => {
+    const entry = map[el.dataset.copyId];
+    if (!entry) return;
+    if (entry.en) el.dataset.en = entry.en;
+    if (entry.es) el.dataset.es = entry.es;
+  });
+  const currentLang = document.documentElement.getAttribute("lang") || "en";
+  applyLanguage(currentLang);
+}
+
+async function initSheetsCopy() {
+  if (!SHEETS_CSV_URL) return;
+
+  // Aplica caché de sesión al instante para evitar parpadeos al navegar entre páginas
+  try {
+    const cached = sessionStorage.getItem(COPY_CACHE_KEY);
+    if (cached) applyCopyMap(JSON.parse(cached));
+  } catch (_) {}
+
+  // Refresca en segundo plano desde Google Sheets
+  try {
+    const res = await fetch(SHEETS_CSV_URL, { cache: "no-store" });
+    if (!res.ok) return;
+    const csvText = await res.text();
+    const map = csvToCopyMap(csvText);
+    if (!map) return;
+    applyCopyMap(map);
+    try {
+      sessionStorage.setItem(COPY_CACHE_KEY, JSON.stringify(map));
+    } catch (_) {}
+  } catch (_) {
+    // Si no hay red o falla el fetch, se mantienen los textos base del HTML
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. COPIAR EMAIL EN CONTACT (solo copia al portapapeles, nunca abre Gmail)
    -------------------------------------------------------------------------- */
 function copyTextToClipboard(text) {
   if (navigator.clipboard && window.isSecureContext) {
@@ -141,7 +257,7 @@ function initCopyButtons() {
 }
 
 /* --------------------------------------------------------------------------
-   4. SCROLL-SPY PARA EL ÍNDICE IZQUIERDO DE LOS CASE STUDIES
+   5. SCROLL-SPY PARA EL ÍNDICE IZQUIERDO DE LOS CASE STUDIES
    -------------------------------------------------------------------------- */
 function initScrollSpy() {
   const tocLinks = document.querySelectorAll(".toc-link");

@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
@@ -16,7 +16,7 @@
 
   <!-- Mobile Sticky Header -->
   <header class="mobile-header">
-    <a class="mobile-brand" href="/">
+    <a class="mobile-brand" href="index.html">
       <div class="cat-avatar">
         <img src="assets/images/cat-avatar.png" alt="Rosmari cat logo" onerror="this.style.display='none'" />
       </div>
@@ -35,9 +35,9 @@
     <!-- Desktop Sidebar -->
     <aside class="sidebar">
       <div class="sidebar-top">
-        <div class="location-line" data-en="MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY" data-es="MADRID, ES &nbsp;|&nbsp; PROBABLEMENTE SOLEADO">MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY</div>
+        <div class="location-line" data-en="MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY" data-es="MADRID, ES &nbsp;|&nbsp; PROBABLEMENTE SOLEADO" data-copy-id="global.location">MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY</div>
 
-        <a class="brand-row" href="/">
+        <a class="brand-row" href="index.html">
           <div class="cat-avatar">
             <img src="assets/images/cat-avatar.png" alt="Rosmari cat logo" onerror="this.style.display='none'" />
           </div>
@@ -51,21 +51,21 @@
           class="brand-bio"
           data-en="I love playing with complex ideas through design; crafting creative solutions that feel like they've always been there."
           data-es="Me encanta jugar con ideas complejas a través del diseño; creando soluciones que parecen haber estado siempre ahí."
-        >
+         data-copy-id="global.bio">
           I love playing with complex ideas through design; crafting creative solutions that feel like they've always been there.
         </p>
 
-        <a class="experiments-pill" href="/experiments">
+        <a class="experiments-pill" href="experiments.html">
           <span class="pill-icon" aria-hidden="true">★</span>
           <span>Experiments</span>
-          <span class="pill-sub" data-en="· want to play? ↗" data-es="· ¿jugamos? ↗">· want to play? ↗</span>
+          <span class="pill-sub" data-en="· want to play? ↗" data-es="· ¿jugamos? ↗" data-copy-id="global.experiments_sub">· want to play? ↗</span>
         </a>
       </div>
 
       <nav class="nav-bar" aria-label="Main navigation">
-        <a class="nav-pill" href="/" data-en="Work" data-es="Work">Work</a>
-        <a class="nav-pill" href="/about" data-en="About" data-es="Sobre mí">About</a>
-        <a class="nav-pill" href="/contact" data-en="Contact" data-es="Contacto">Contact</a>
+        <a class="nav-pill" href="index.html" data-en="Work" data-es="Work" data-copy-id="global.nav_work">Work</a>
+        <a class="nav-pill" href="about.html" data-en="About" data-es="Sobre mí" data-copy-id="global.nav_about">About</a>
+        <a class="nav-pill" href="contact.html" data-en="Contact" data-es="Contacto" data-copy-id="global.nav_contact">Contact</a>
         <button class="util-btn" data-lang-toggle type="button" aria-label="Toggle language">EN</button>
         <button class="util-btn" data-theme-toggle type="button" aria-label="Switch theme">☾</button>
       </nav>
@@ -82,7 +82,7 @@
           </div>
           <button class="btn-primary exp-shuffle" type="button" id="exp-shuffle">
             <span aria-hidden="true">↻</span>
-            <span data-en="Shuffle game" data-es="Cambiar juego">Shuffle game</span>
+            <span data-en="Shuffle game" data-es="Cambiar juego" data-copy-id="experiments.01_shuffle_game">Shuffle game</span>
           </button>
         </div>
 
@@ -97,7 +97,7 @@
               id="synth-readout"
               data-en="TRY PLAYING THE PIANO"
               data-es="PRUEBA A TOCAR EL PIANO"
-            >
+             data-copy-id="experiments.02_try_playing_the_piano">
               TRY PLAYING THE PIANO
             </span>
           </div>
@@ -146,7 +146,7 @@
                 class="sound-picker-label"
                 data-en="CHOOSE YOUR SOUND HERE:"
                 data-es="ELIGE TU SONIDO AQUÍ:"
-              >
+               data-copy-id="experiments.03_choose_your_sound_here">
                 CHOOSE YOUR SOUND HERE:
               </p>
               <div class="sound-pads-grid" role="group" aria-label="Choose synth sound">
@@ -170,7 +170,7 @@
             class="stage-poetic"
             data-en="You can make music here. let your soul rest and have fun"
             data-es="Puedes hacer música aquí. deja descansar tu alma y diviértete"
-          >
+           data-copy-id="experiments.04_you_can_make_music">
             You can make music here. let your soul rest and have fun
           </p>
         </div>
@@ -189,14 +189,14 @@
           </div>
 
           <div class="garden-seed-bar">
-            <span class="seed-label" data-en="SEED" data-es="SEMILLA">SEED</span>
+            <span class="seed-label" data-en="SEED" data-es="SEMILLA" data-copy-id="experiments.05_seed">SEED</span>
             <button
               class="seed-lucky is-active"
               type="button"
               data-flower="random"
               data-en="I'm feeling lucky"
               data-es="Voy a tener suerte"
-            >
+             data-copy-id="experiments.06_im_feeling_lucky">
               I'm feeling lucky
             </button>
             <div class="seed-circles" id="seed-circles" role="group" aria-label="Choose flower seed"></div>
@@ -208,9 +208,9 @@
 
   <!-- Mobile Floating Bottom Nav -->
   <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
-    <a class="nav-pill" href="/" data-en="Work" data-es="Work">Work</a>
-    <a class="nav-pill" href="/about" data-en="About" data-es="Sobre mí">About</a>
-    <a class="nav-pill" href="/contact" data-en="Contact" data-es="Contacto">Contact</a>
+    <a class="nav-pill" href="index.html" data-en="Work" data-es="Work" data-copy-id="global.nav_work">Work</a>
+    <a class="nav-pill" href="about.html" data-en="About" data-es="Sobre mí" data-copy-id="global.nav_about">About</a>
+    <a class="nav-pill" href="contact.html" data-en="Contact" data-es="Contacto" data-copy-id="global.nav_contact">Contact</a>
   </nav>
 
   <script src="js/main.js"></script>
