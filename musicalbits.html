@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MusicalBits — Rosmari Varela</title>
+  <meta name="description" content="MusicalBits case study by Rosmari Varela: making music production approachable for beginners in a responsive dark-mode web experience." />
+  <link rel="icon" type="image/png" href="assets/images/cat-avatar.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="top-gradient-bar" aria-hidden="true"></div>
+
+  <!-- Mobile Sticky Header -->
+  <header class="mobile-header">
+    <a class="mobile-brand" href="index.html">
+      <div class="cat-avatar">
+        <img src="assets/images/cat-avatar.png" alt="Rosmari cat logo" onerror="this.style.display='none'" />
+      </div>
+      <div>
+        <p class="brand-name">Rosmari Varela</p>
+        <p class="brand-role">Product designer / creative</p>
+      </div>
+    </a>
+    <div class="mobile-utils">
+      <button class="util-btn" data-lang-toggle type="button" aria-label="Toggle language">EN</button>
+      <button class="util-btn" data-theme-toggle type="button" aria-label="Switch theme">☾</button>
+    </div>
+  </header>
+
+  <div class="portfolio-shell">
+    <!-- Desktop Sidebar con TOC -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="location-line" data-en="MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY" data-es="MADRID, ES &nbsp;|&nbsp; PROBABLEMENTE SOLEADO">MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY</div>
+
+        <a class="brand-row" href="index.html">
+          <div class="cat-avatar">
+            <img src="assets/images/cat-avatar.png" alt="Rosmari cat logo" onerror="this.style.display='none'" />
+          </div>
+          <div>
+            <p class="brand-name">Rosmari Varela</p>
+            <p class="brand-role">Product designer / creative</p>
+          </div>
+        </a>
+
+        <div class="cs-sidebar-nav">
+          <a class="back-pill" href="index.html" data-en="← Back to work" data-es="← Volver a proyectos">← Back to work</a>
+
+          <div>
+            <p class="toc-heading" data-en="On this page" data-es="En esta página">On this page</p>
+            <ul class="toc-list">
+              <li><a class="toc-link is-active" href="#why-care"><span class="toc-num">01</span><span data-en="Why should we care?" data-es="¿Por qué debería importarnos?">Why should we care?</span></a></li>
+              <li><a class="toc-link" href="#background"><span class="toc-num">02</span><span data-en="Background" data-es="Contexto">Background</span></a></li>
+              <li><a class="toc-link" href="#real-problem"><span class="toc-num">03</span><span data-en="The real problem" data-es="El problema real">The real problem</span></a></li>
+              <li><a class="toc-link" href="#constraints"><span class="toc-num">04</span><span data-en="What I could not ignore" data-es="Lo que no podía ignorar">What I could not ignore</span></a></li>
+              <li><a class="toc-link" href="#decisions"><span class="toc-num">05</span><span data-en="Decisions & visual solutions" data-es="Decisiones y soluciones visuales">Decisions &amp; visual solutions</span></a></li>
+              <li><a class="toc-link" href="#outcome"><span class="toc-num">06</span><span data-en="Outcome" data-es="Resultados">Outcome</span></a></li>
+              <li><a class="toc-link" href="#reflection"><span class="toc-num">07</span><span data-en="What I’d do differently" data-es="Qué haría distinto">What I’d do differently</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <nav class="nav-bar" aria-label="Main navigation">
+        <a class="nav-pill is-active" href="index.html" data-en="Work" data-es="Work">Work</a>
+        <a class="nav-pill" href="about.html" data-en="About" data-es="Sobre mí">About</a>
+        <a class="nav-pill" href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+        <button class="util-btn" data-lang-toggle type="button" aria-label="Toggle language">EN</button>
+        <button class="util-btn" data-theme-toggle type="button" aria-label="Switch theme">☾</button>
+      </nav>
+    </aside>
+
+    <!-- Case Study Content (EN literal + ES tus palabras exactas) -->
+    <main class="main-content">
+      <article class="case-study">
+
+        <!-- 01 · WHY SHOULD WE CARE? -->
+        <section class="cs-section" id="why-care">
+          <h1
+            class="cs-h1"
+            data-en="Do you want to make music? Try MusicalBits"
+            data-es="¿Quieres hacer música? Prueba MusicalBits"
+          >
+            Do you want to make music? Try MusicalBits
+          </h1>
+          <p
+            class="cs-lead"
+            data-en="Have you ever seen what the programs music producers use to make music look like? For someone just starting to compose, they look tremendously complex. Many beginner musicians give up before finishing their first track, because they have to learn two huge fields: how to use a new program and music theory. MusicalBits is a website that sets out to solve both of these fields in a single experience."
+            data-es="¿Has visto alguna vez cómo son los programas que usan los productores musicales para hacer música? Para alguien que está empezando a componer, se ven tremendamente complejos. Muchos músicos principiantes abandonan antes de haber terminado su primer tema, porque deben aprender dos grandes campos: a usar un programa nuevo y teoría musical. MusicalBits es una web que se propone solventar estos dos campos en una única experiencia."
+          >
+            Have you ever seen what the programs music producers use to make music look like? For someone just starting to compose, they look tremendously complex. Many beginner musicians give up before finishing their first track, because they have to learn two huge fields: how to use a new program and music theory. MusicalBits is a website that sets out to solve both of these fields in a single experience.
+          </p>
+
+          <div class="meta-strip">
+            <div class="meta-item">
+              <span class="meta-label" data-en="Status" data-es="Estado">Status</span>
+              <span class="meta-value" data-en="Concept - Hi-Fi UI" data-es="Concepto - UI Hi-Fi">Concept - Hi-Fi UI</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label" data-en="Role" data-es="Rol">Role</span>
+              <span class="meta-value">Product Designer</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label" data-en="Timeline" data-es="Duración">Timeline</span>
+              <span class="meta-value" data-en="A weekend · 2026" data-es="Un fin de semana · 2026">A weekend · 2026</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label" data-en="Team" data-es="Equipo">Team</span>
+              <span class="meta-value" data-en="Solo project" data-es="Proyecto individual">Solo project</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label" data-en="Product" data-es="Producto">Product</span>
+              <span class="meta-value" data-en="Web & Mobile (ES/EN)" data-es="Web y móvil (ES/EN)">Web &amp; Mobile (ES/EN)</span>
+            </div>
+          </div>
+
+          <div class="visual-stage">
+            <div class="media-slot media-slot--wide">
+              <img src="assets/images/musicalbits/hero.png" alt="MusicalBits main interface" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+              <span>assets/images/musicalbits/hero.png</span>
+            </div>
+          </div>
+
+          <p class="eyebrow" data-en="WHY SHOULD WE CARE?" data-es="¿POR QUÉ DEBERÍA IMPORTARNOS?">WHY SHOULD WE CARE?</p>
+
+          <div class="big-stats">
+            <div class="stat-item">
+              <span class="stat-num" data-en="2 fields" data-es="2 campos">2 fields</span>
+              <p class="stat-desc" data-en="learning a complex program and music theory at the same time" data-es="aprender un programa complejo y teoría musical a la vez">learning a complex program and music theory at the same time</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">1 loop</span>
+              <p class="stat-desc" data-en="breaking the tutorial loop and finishing your first piece" data-es="romper el bucle de tutoriales y sacar tu primera pieza">breaking the tutorial loop and finishing your first piece</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-en="1 weekend" data-es="1 finde">1 weekend</span>
+              <p class="stat-desc" data-en="from concept to responsive Hi-Fi in under 20 hours" data-es="de concepto a Hi-Fi responsive en menos de 20 horas">from concept to responsive Hi-Fi in under 20 hours</p>
+            </div>
+          </div>
+
+          <p
+            class="cs-prose"
+            data-en="Imagine you want to make music and you don’t know where to start."
+            data-es="Imagina que quieres hacer música y no sabes por dónde empezar."
+          >
+            Imagine you want to make music and you don’t know where to start.
+          </p>
+          <p
+            class="cs-prose"
+            data-en="You open tutorials on YouTube, hear strange concepts explained in detail, without understanding anything. You look for another tutorial, maybe more focused on beginners this time, and start over."
+            data-es="Abres tutoriales en youtube, escuchas conceptos raros explicados con detalle, pero sin entender nada. Buscas otro tutorial, quizá más enfocado a principiantes esta vez, y vuelves a empezar."
+          >
+            You open tutorials on YouTube, hear strange concepts explained in detail, without understanding anything. You look for another tutorial, maybe more focused on beginners this time, and start over.
+          </p>
+          <p
+            class="cs-prose"
+            data-en="Many beginners get stuck in a loop of watching YouTube videos and, because they think they still lack knowledge, they never open the program and make their first track."
+            data-es="Muchos principiantes se quedan atrapados en un loop de ver vídeos en Youtube y, como creen que les falta más conocimiento, nunca abren el programa y hacen su primer tema."
+          >
+            Many beginners get stuck in a loop of watching YouTube videos and, because they think they still lack knowledge, they never open the program and make their first track.
+          </p>
+          <p class="cs-prose">
+            <strong
+              data-en="Seeing this problem, I thought I could solve it with a bit of time, care, and a design process. Here is the result."
+              data-es="Al ver este problema, pensé que podría solucionarlo con un poco de tiempo, mimo y un proceso de diseño. Aquí tienes el resultado."
+            >
+              Seeing this problem, I thought I could solve it with a bit of time, care, and a design process. Here is the result.
+            </strong>
+          </p>
+        </section>
+
+        <!-- 02 · BACKGROUND -->
+        <section class="cs-section" id="background">
+          <p class="eyebrow" data-en="BACKGROUND" data-es="CONTEXTO">BACKGROUND</p>
+          <p
+            class="cs-prose"
+            data-en="When I started producing on my own, I went to private lessons to pick up what I needed and get a track done. It was a somewhat discouraging process with a steep learning curve."
+            data-es="Al empezar a producir por mi cuenta, acudí a clases particulares para pillar lo necesario y sacar un tema adelante. Fue un proceso algo desalentador y con una gran curva de aprendizaje."
+          >
+            When I started producing on my own, I went to private lessons to pick up what I needed and get a track done. It was a somewhat discouraging process with a steep learning curve.
+          </p>
+          <p
+            class="cs-prose"
+            data-en="Because of that, I wanted to look for a simple solution for those going through the same thing, so that in a short time they see they are capable of making music on their own and that, maybe, learning to make tracks is a super fun process worth fighting for."
+            data-es="Por eso, quise buscar una solución sencilla para aquellos que pasen por lo mismo, para que en poco tiempo vean que son capaces de hacer música por ellos mismos y que, quizá, aprender a hacer temas es un proceso divertidísimo por el que vale la pena luchar."
+          >
+            Because of that, I wanted to look for a simple solution for those going through the same thing, so that in a short time they see they are capable of making music on their own and that, maybe, learning to make tracks is a super fun process worth fighting for.
+          </p>
+        </section>
+
+        <!-- 03 · THE REAL PROBLEM -->
+        <section class="cs-section" id="real-problem">
+          <div class="reading-col">
+            <div>
+              <p class="eyebrow" data-en="THE REAL PROBLEM" data-es="EL PROBLEMA REAL">THE REAL PROBLEM</p>
+              <h2
+                class="cs-h2"
+                data-en="Have you ever seen a DAW (Digital Audio Workstation)?"
+                data-es="¿Has visto alguna vez un DAW (Digital Audio Workstation)?"
+              >
+                Have you ever seen a DAW (Digital Audio Workstation)?
+              </h2>
+            </div>
+
+            <ul class="bullet-list">
+              <li
+                data-en="They are the programs where you make music digitally, and they are very intimidating at first; you have so much information on screen that you think it’s impossible to make music with them."
+                data-es="Son los programas donde haces música digitalmente, e intimidan mucho de primeras; tienes tanta información en pantalla que crees que es imposible hacer música con ellos."
+              >
+                They are the programs where you make music digitally, and they are very intimidating at first; you have so much information on screen that you think it’s impossible to make music with them.
+              </li>
+              <li
+                data-en="Apart from this, there are few mobile versions to mess around with that display the information well and let you play around making a first loop."
+                data-es="Aparte de esto, hay pocas versiones en mobile donde trastear que enseñen bien la información y con las que puedas jugar a hacer un primer loop."
+              >
+                Apart from this, there are few mobile versions to mess around with that display the information well and let you play around making a first loop.
+              </li>
+              <li
+                data-en="And, as if that weren’t enough, you have to learn two subjects at the same time: music theory and a complex program, from scratch."
+                data-es="Y, por si no fuera poco, debes aprender dos temas a la vez: teoría musical y un programa complejo, desde cero."
+              >
+                And, as if that weren’t enough, you have to learn two subjects at the same time: music theory and a complex program, from scratch.
+              </li>
+            </ul>
+
+            <div class="insight-callout">
+              <span class="insight-label" data-en="☆ THE CHALLENGE" data-es="☆ EL RETO">☆ THE CHALLENGE</span>
+              <p
+                class="insight-text"
+                data-en="Could it be possible to make a first contact with the world of music production more approachable for beginners? Let’s find out."
+                data-es="¿Será posible hacer que una primera toma de contacto en el mundo de la producción musical sea más amena para los principiantes? Averigüémoslo."
+              >
+                Could it be possible to make a first contact with the world of music production more approachable for beginners? Let’s find out.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 04 · WHAT I COULD NOT IGNORE -->
+        <section class="cs-section" id="constraints">
+          <p class="eyebrow" data-en="WHAT I COULD NOT IGNORE" data-es="LO QUE NO PODÍA IGNORAR">WHAT I COULD NOT IGNORE</p>
+          <h2
+            class="cs-h2"
+            data-en="One weekend, a mobile version, and the minimum theory"
+            data-es="Un fin de semana, versión mobile y la teoría mínima"
+          >
+            One weekend, a mobile version, and the minimum theory
+          </h2>
+          <p
+            class="cs-prose"
+            data-en="The first thing was trying to have a prototype in one weekend, nothing more, nothing less."
+            data-es="Lo primero fue intentar tener un prototipo en un fin de semana, ni más, ni menos."
+          >
+            The first thing was trying to have a prototype in one weekend, nothing more, nothing less.
+          </p>
+          <p
+            class="cs-prose"
+            data-en="Apart from this, I wanted to make a mobile version, so people with little time and little desire to open their computer can do quick musical experiments anywhere."
+            data-es="Aparte de esto, quise hacer una versión mobile, para que gente con poco tiempo y pocas ganas de abrir el ordenador pueda hacer testeos musicales rápidos donde sea."
+          >
+            Apart from this, I wanted to make a mobile version, so people with little time and little desire to open their computer can do quick musical experiments anywhere.
+          </p>
+          <p
+            class="cs-prose"
+            data-en="The last thing was thinking about how to add the bare minimum, basic music theory to easily understand what you need to do. Just enough to make something sound good without waiting long."
+            data-es="Lo último fue pensar en cómo añadir lo básico, mínimo posible de teoría musical para entender fácilmente qué debes hacer. Lo suficiente para poder hacer que algo suene bien sin esperar mucho tiempo."
+          >
+            The last thing was thinking about how to add the bare minimum, basic music theory to easily understand what you need to do. Just enough to make something sound good without waiting long.
+          </p>
+        </section>
+
+        <!-- 05 · DECISIONS & VISUAL SOLUTIONS -->
+        <section class="cs-section" id="decisions">
+          <div>
+            <p class="eyebrow" data-en="LET ME EXPLAIN MYSELF" data-es="DÉJAME EXPLICARME">LET ME EXPLAIN MYSELF</p>
+            <h2 class="cs-h2" data-en="Decisions & Visual Solutions" data-es="Decisiones y soluciones visuales">Decisions &amp; Visual Solutions</h2>
+          </div>
+
+          <!-- Decision 01 -->
+          <div class="decision-block">
+            <div class="decision-copy">
+              <p class="eyebrow" data-en="DECISION 01" data-es="DECISIÓN 01">DECISION 01</p>
+              <h3 class="cs-h3" data-en="Minimal sections" data-es="Secciones mínimas">Minimal sections</h3>
+              <p
+                class="cs-prose"
+                data-en="Music is very complex, so I decided to divide its creation into four different sections: melody, percussion, bass, and chords. With these four elements, a person can make simple musical pieces almost without realizing it."
+                data-es="La música es muy compleja, así que decidí dividir su creación en cuatro apartados diferentes: melodía, percusión, bajo y acordes. Con estos cuatro elementos una persona puede hacer piezas musicales sencillas sin saberlo, casi."
+              >
+                Music is very complex, so I decided to divide its creation into four different sections: melody, percussion, bass, and chords. With these four elements, a person can make simple musical pieces almost without realizing it.
+              </p>
+              <p
+                class="cs-prose"
+                data-en="Each section lets you choose 5 different sounds and draw notes on a basic piano roll, so it’s very visual; this is to avoid someone freezing up in front of 50 sounds to choose from. The notes on the piano roll are all within a scale that the user can choose, so we always avoid dissonant sounds from the start."
+                data-es="Cada sección te permite elegir 5 sonidos diferentes y dibujar notas en un piano roll básico, para que sea muy visual; esto es así para evitar que una persona se quede paralizada ante 50 sonidos para elegir. Las notas del piano roll están todas dentro de una escala que el usuario puede elegir, así evitamos siempre tener sonidos disonantes desde el principio."
+              >
+                Each section lets you choose 5 different sounds and draw notes on a basic piano roll, so it’s very visual; this is to avoid someone freezing up in front of 50 sounds to choose from. The notes on the piano roll are all within a scale that the user can choose, so we always avoid dissonant sounds from the start.
+              </p>
+            </div>
+            <div class="visual-stage">
+              <div class="sketch-desk-row">
+                <div class="media-slot media-slot--sketch">
+                  <img src="assets/images/musicalbits/sketches.png" alt="Early paper sketches" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                  <span>musicalbits/sketches.png</span>
+                </div>
+                <div class="media-slot media-slot--wide">
+                  <img src="assets/images/musicalbits/desktop-1.png" alt="Hi-Fi piano roll" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                  <span>musicalbits/desktop-1.png</span>
+                </div>
+              </div>
+              <p
+                class="stage-caption"
+                data-en="From paper sketches to a four-section piano roll with five sounds per layer locked to a single scale."
+                data-es="De bocetos en papel a un piano roll de cuatro secciones y cinco sonidos por capa dentro de una misma escala."
+              >
+                From paper sketches to a four-section piano roll with five sounds per layer locked to a single scale.
+              </p>
+            </div>
+          </div>
+
+          <!-- Decision 02 -->
+          <div class="decision-block">
+            <div class="decision-copy">
+              <p class="eyebrow" data-en="DECISION 02" data-es="DECISIÓN 02">DECISION 02</p>
+              <h3 class="cs-h3" data-en="Made for the night" data-es="Hecho para la noche">Made for the night</h3>
+              <p
+                class="cs-prose"
+                data-en="When creating this project I thought about a user who, after a long day of work, gets home at night and wants to tinker with music for fun. Because of this, I chose to make the website in dark mode right away, to avoid tiring the eyes of the people who want to use it."
+                data-es="Al crear este proyecto pensé en un usuario que, después de un largo día de trabajo, llega a casa en la noche y quiere hacer trasteos musicales por diversión. Por esto, elegí directamente hacer la web en dark mode, para evitar cansar la vista de las personas que lo quieran usar."
+              >
+                When creating this project I thought about a user who, after a long day of work, gets home at night and wants to tinker with music for fun. Because of this, I chose to make the website in dark mode right away, to avoid tiring the eyes of the people who want to use it.
+              </p>
+            </div>
+            <div class="visual-stage">
+              <div class="desk-mob-row">
+                <div class="media-slot media-slot--wide">
+                  <img src="assets/images/musicalbits/desktop-1.png" alt="Desktop dark mode" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                  <span>musicalbits/desktop-1.png</span>
+                </div>
+                <div class="media-slot media-slot--tall">
+                  <img src="assets/images/musicalbits/mobile.png" alt="Mobile dark mode" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                  <span>musicalbits/mobile.png</span>
+                </div>
+              </div>
+              <p
+                class="stage-caption"
+                data-en="Dark mode designed for late-night sessions, adapted to desktop and vertical mobile."
+                data-es="Dark mode pensado para sesiones nocturnas, adaptado a escritorio y a versión mobile vertical."
+              >
+                Dark mode designed for late-night sessions, adapted to desktop and vertical mobile.
+              </p>
+            </div>
+          </div>
+
+          <!-- Decision 03 -->
+          <div class="decision-block">
+            <div class="decision-copy">
+              <p class="eyebrow" data-en="DECISION 03" data-es="DECISIÓN 03">DECISION 03</p>
+              <h3 class="cs-h3" data-en="Small notes on each theory section" data-es="Pequeñas anotaciones sobre cada apartado teórico">Small notes on each theory section</h3>
+              <p
+                class="cs-prose"
+                data-en="To give a minimum of sense to what the user needs to do, there are minimal notes on music theory and examples that can be listened to on the same page, as well as links to expand knowledge on each section."
+                data-es="Para dar un mínimo de sentido a lo que el usuario debe hacer, hay anotaciones mínimas sobre teoría musical y ejemplos que se pueden escuchar en la misma página, además de enlaces para expandir el conocimiento de cada apartado."
+              >
+                To give a minimum of sense to what the user needs to do, there are minimal notes on music theory and examples that can be listened to on the same page, as well as links to expand knowledge on each section.
+              </p>
+            </div>
+            <div class="visual-stage">
+              <div class="media-slot media-slot--wide">
+                <img src="assets/images/musicalbits/desktop-2.png" alt="Desktop with contextual music theory notes" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                <span>assets/images/musicalbits/desktop-2.png</span>
+              </div>
+              <p
+                class="stage-caption"
+                data-en="Micro theory notes integrated alongside the sequencer, with playable examples and links to go deeper."
+                data-es="Micro-anotaciones teóricas integradas junto al secuenciador, con ejemplos escuchables y enlaces para profundizar."
+              >
+                Micro theory notes integrated alongside the sequencer, with playable examples and links to go deeper.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 06 · OUTCOME -->
+        <section class="cs-section" id="outcome">
+          <div>
+            <p class="eyebrow" data-en="OUTCOME" data-es="RESULTADOS">OUTCOME</p>
+            <h2 class="cs-h2" data-en="Result and next steps" data-es="Resultado y siguientes pasos">Result and next steps</h2>
+          </div>
+
+          <div class="stepper">
+            <div class="step-row step-row--transition">
+              <div class="step-rail">
+                <span class="step-dot"></span>
+                <span class="step-num">01</span>
+              </div>
+              <div class="step-content">
+                <h3 class="step-title" data-en="Responsive ES/EN website ready to make loops" data-es="Web responsive en ES/EN lista para crear loops">Responsive ES/EN website ready to make loops</h3>
+                <p
+                  class="cs-prose"
+                  data-en="The result is a responsive website that lets the user make musical loops in a few minutes, export them, and share them, making sure they always sound good by directly picking notes from the chosen scale. I made versions in English and Spanish and made sure there was enough contrast so it is legible and functional."
+                  data-es="El resultado es una web responsive que permite al usuario hacer loops musicales en pocos minutos, exportarlos y compartirlos, haciendo que siempre suenen bien por escoger directamente notas de la escala en específico. Hice versiones en inglés y español y me fijé que hubiera contraste suficiente para que sea legible y funcional."
+                >
+                  The result is a responsive website that lets the user make musical loops in a few minutes, export them, and share them, making sure they always sound good by directly picking notes from the chosen scale. I made versions in English and Spanish and made sure there was enough contrast so it is legible and functional.
+                </p>
+              </div>
+            </div>
+
+            <div class="step-row step-row--pending">
+              <div class="step-rail">
+                <span class="step-dot"></span>
+                <span class="step-num">02</span>
+              </div>
+              <div class="step-content">
+                <h3 class="step-title" data-en="Usability testing with real users" data-es="Usability testing con usuarios reales">Usability testing with real users</h3>
+                <p
+                  class="cs-prose"
+                  data-en="The next step is to test the functional prototype with real users to see if there is anything to add, remove, or change."
+                  data-es="El siguiente paso es testear el prototipo funcional con usuarios reales para ver si hay algo que añadir, quitar o cambiar."
+                >
+                  The next step is to test the functional prototype with real users to see if there is anything to add, remove, or change.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 07 · WHAT I'D DO DIFFERENTLY -->
+        <section class="cs-section" id="reflection">
+          <p class="eyebrow" data-en="WHAT I’D DO DIFFERENTLY" data-es="QUÉ HARÍA DISTINTO">WHAT I’D DO DIFFERENTLY</p>
+          <h2 class="cs-h2" data-en="A playful creative space to learn without fear" data-es="Un espacio creativo juguetón para aprender sin miedo">A playful creative space to learn without fear</h2>
+          <p
+            class="cs-prose"
+            data-en="For next time, maybe I would have liked to take it further, do more thorough research with surveyed users and a few interviews, but I’ll leave that for later steps."
+            data-es="Para la próxima, quizá me hubiese gustado extenderlo más allá, hacer una investigación más completa con usuarios encuestados y alguna entrevista, pero lo dejo para pasos posteriores."
+          >
+            For next time, maybe I would have liked to take it further, do more thorough research with surveyed users and a few interviews, but I’ll leave that for later steps.
+          </p>
+          <p
+            class="cs-prose"
+            data-en="I feel proud to say I turned a problem that was hard for me to solve on my own into a playful creative space that invites the everyday user to learn more."
+            data-es="Me siento orgullosa de decir que convertí un problema que me costó solucionar por mí misma en un espacio creativo juguetón que invita al usuario común a aprender más."
+          >
+            I feel proud to say I turned a problem that was hard for me to solve on my own into a playful creative space that invites the everyday user to learn more.
+          </p>
+          <p
+            class="cs-pull-quote"
+            data-en="That, which is no small thing, is enough for me."
+            data-es="Con eso, que no es poco, me vale."
+          >
+            That, which is no small thing, is enough for me.
+          </p>
+
+          <div class="cs-footer">
+            <a class="btn-soft" href="index.html" data-en="← Back to all projects" data-es="← Volver a todos los proyectos">← Back to all projects</a>
+            <a class="btn-primary" href="feminine-famine.html" data-en="Next project: Feminine Famine →" data-es="Siguiente proyecto: Feminine Famine →">Next project: Feminine Famine →</a>
+          </div>
+        </section>
+
+      </article>
+    </main>
+  </div>
+
+  <!-- Mobile Floating Bottom Nav -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a class="nav-pill is-active" href="index.html" data-en="Work" data-es="Work">Work</a>
+    <a class="nav-pill" href="about.html" data-en="About" data-es="Sobre mí">About</a>
+    <a class="nav-pill" href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

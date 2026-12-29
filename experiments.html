@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experiments — Rosmari Varela</title>
+  <meta name="description" content="Interactive creative experiments by Rosmari Varela: Pocket Synth and Community Garden." />
+  <link rel="icon" type="image/png" href="assets/images/cat-avatar.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="top-gradient-bar" aria-hidden="true"></div>
+
+  <!-- Mobile Sticky Header -->
+  <header class="mobile-header">
+    <a class="mobile-brand" href="index.html">
+      <div class="cat-avatar">
+        <img src="assets/images/cat-avatar.png" alt="Rosmari cat logo" onerror="this.style.display='none'" />
+      </div>
+      <div>
+        <p class="brand-name">Rosmari Varela</p>
+        <p class="brand-role">Product designer / creative</p>
+      </div>
+    </a>
+    <div class="mobile-utils">
+      <button class="util-btn" data-lang-toggle type="button" aria-label="Toggle language">EN</button>
+      <button class="util-btn" data-theme-toggle type="button" aria-label="Switch theme">☾</button>
+    </div>
+  </header>
+
+  <div class="portfolio-shell">
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="location-line" data-en="MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY" data-es="MADRID, ES &nbsp;|&nbsp; PROBABLEMENTE SOLEADO">MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY</div>
+
+        <a class="brand-row" href="index.html">
+          <div class="cat-avatar">
+            <img src="assets/images/cat-avatar.png" alt="Rosmari cat logo" onerror="this.style.display='none'" />
+          </div>
+          <div>
+            <p class="brand-name">Rosmari Varela</p>
+            <p class="brand-role">Product designer / creative</p>
+          </div>
+        </a>
+
+        <p
+          class="brand-bio"
+          data-en="I love playing with complex ideas through design; crafting creative solutions that feel like they've always been there."
+          data-es="Me encanta jugar con ideas complejas a través del diseño; creando soluciones que parecen haber estado siempre ahí."
+        >
+          I love playing with complex ideas through design; crafting creative solutions that feel like they've always been there.
+        </p>
+
+        <a class="experiments-pill" href="experiments.html">
+          <span class="pill-icon" aria-hidden="true">★</span>
+          <span>Experiments</span>
+          <span class="pill-sub" data-en="· want to play? ↗" data-es="· ¿jugamos? ↗">· want to play? ↗</span>
+        </a>
+      </div>
+
+      <nav class="nav-bar" aria-label="Main navigation">
+        <a class="nav-pill" href="index.html" data-en="Work" data-es="Work">Work</a>
+        <a class="nav-pill" href="about.html" data-en="About" data-es="Sobre mí">About</a>
+        <a class="nav-pill" href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+        <button class="util-btn" data-lang-toggle type="button" aria-label="Toggle language">EN</button>
+        <button class="util-btn" data-theme-toggle type="button" aria-label="Switch theme">☾</button>
+      </nav>
+    </aside>
+
+    <!-- Experiments Content (match exacto con tus diseños de Figma!) -->
+    <main class="main-content">
+      <section class="exp-shell">
+        <!-- Header matching Figma -->
+        <div class="exp-header">
+          <div>
+            <p class="exp-eyebrow" id="exp-eyebrow">EXPERIMENT 01 / 02</p>
+            <h1 class="exp-title" id="exp-title">Pocket Synth</h1>
+          </div>
+          <button class="btn-primary exp-shuffle" type="button" id="exp-shuffle">
+            <span aria-hidden="true">↻</span>
+            <span data-en="Shuffle game" data-es="Cambiar juego">Shuffle game</span>
+          </button>
+        </div>
+
+        <!-- ===============================================================
+             EXPERIMENT 01: POCKET SYNTH (2-Octave Outlined + 4 Sculptural Pads)
+             =============================================================== -->
+        <div class="exp-stage" id="exp-synth" hidden>
+          <div class="stage-top">
+            <span class="stage-year">2027</span>
+            <span
+              class="stage-status"
+              id="synth-readout"
+              data-en="TRY PLAYING THE PIANO"
+              data-es="PRUEBA A TOCAR EL PIANO"
+            >
+              TRY PLAYING THE PIANO
+            </span>
+          </div>
+
+          <div class="synth-deck">
+            <!-- 2-Octave Outlined Piano (Lower: Z-M / S D G H J · Upper: Q-U / 2 3 5 6 7) -->
+            <div class="synth-pianos">
+              <!-- Octave 1 (Greenery highlight) -->
+              <div class="outlined-octave" data-octave-group="low">
+                <button class="o-key o-key--white" type="button" data-midi="48" data-key="z"><span>Z</span></button>
+                <button class="o-key o-key--white" type="button" data-midi="50" data-key="x"><span>X</span></button>
+                <button class="o-key o-key--white" type="button" data-midi="52" data-key="c"><span>C</span></button>
+                <button class="o-key o-key--white" type="button" data-midi="53" data-key="v"><span>V</span></button>
+                <button class="o-key o-key--white" type="button" data-midi="55" data-key="b"><span>B</span></button>
+                <button class="o-key o-key--white" type="button" data-midi="57" data-key="n"><span>N</span></button>
+                <button class="o-key o-key--white" type="button" data-midi="59" data-key="m"><span>M</span></button>
+
+                <button class="o-key o-key--black" style="--pos: 1;" type="button" data-midi="49" data-key="s"><span>S</span></button>
+                <button class="o-key o-key--black" style="--pos: 2;" type="button" data-midi="51" data-key="d"><span>D</span></button>
+                <button class="o-key o-key--black" style="--pos: 4;" type="button" data-midi="54" data-key="g"><span>G</span></button>
+                <button class="o-key o-key--black" style="--pos: 5;" type="button" data-midi="56" data-key="h"><span>H</span></button>
+                <button class="o-key o-key--black" style="--pos: 6;" type="button" data-midi="58" data-key="j"><span>J</span></button>
+              </div>
+
+              <!-- Octave 2 (Salmon highlight) -->
+              <div class="outlined-octave" data-octave-group="high">
+                <button class="o-key o-key--white" type="button" data-midi="60" data-key="q"><span>Q</span></button>
+                <button class="o-key o-key--white" type="button" data-midi="62" data-key="w"><span>W</span></button>
+                <button class="o-key o-key--white" type="button" data-midi="64" data-key="e"><span>E</span></button>
+                <button class="o-key o-key--white" type="button" data-midi="65" data-key="r"><span>R</span></button>
+                <button class="o-key o-key--white" type="button" data-midi="67" data-key="t"><span>T</span></button>
+                <button class="o-key o-key--white" type="button" data-midi="69" data-key="y"><span>Y</span></button>
+                <button class="o-key o-key--white" type="button" data-midi="71" data-key="u"><span>U</span></button>
+
+                <button class="o-key o-key--black" style="--pos: 1;" type="button" data-midi="61" data-key="2"><span>2</span></button>
+                <button class="o-key o-key--black" style="--pos: 2;" type="button" data-midi="63" data-key="3"><span>3</span></button>
+                <button class="o-key o-key--black" style="--pos: 4;" type="button" data-midi="66" data-key="5"><span>5</span></button>
+                <button class="o-key o-key--black" style="--pos: 5;" type="button" data-midi="68" data-key="6"><span>6</span></button>
+                <button class="o-key o-key--black" style="--pos: 6;" type="button" data-midi="70" data-key="7"><span>7</span></button>
+              </div>
+            </div>
+
+            <!-- 4 Sculptural Sound Pads (CHOOSE YOUR SOUND HERE:) -->
+            <div class="sound-picker">
+              <p
+                class="sound-picker-label"
+                data-en="CHOOSE YOUR SOUND HERE:"
+                data-es="ELIGE TU SONIDO AQUÍ:"
+              >
+                CHOOSE YOUR SOUND HERE:
+              </p>
+              <div class="sound-pads-grid" role="group" aria-label="Choose synth sound">
+                <button class="sound-pad sound-pad--tri is-active" type="button" data-sound="triangle" title="Triangle Synth" aria-label="Triangle Synth">
+                  <svg viewBox="0 0 100 100" aria-hidden="true">
+                    <polygon points="50,6 94,84 6,84" fill="none" stroke="rgba(255,254,245,0.75)" stroke-width="2.2"/>
+                    <polygon points="50,18 83,77 17,77" fill="none" stroke="rgba(255,254,245,0.75)" stroke-width="2.2"/>
+                    <polygon points="50,30 72,70 28,70" fill="none" stroke="rgba(255,254,245,0.75)" stroke-width="2.2"/>
+                    <polygon points="50,42 61,63 39,63" fill="none" stroke="rgba(255,254,245,0.75)" stroke-width="2.2"/>
+                    <polygon points="50,51 54,58 46,58" fill="none" stroke="rgba(255,254,245,0.75)" stroke-width="2.2"/>
+                  </svg>
+                </button>
+                <button class="sound-pad sound-pad--conic" type="button" data-sound="sawtooth" title="Warm Saw" aria-label="Warm Saw"></button>
+                <button class="sound-pad sound-pad--radial" type="button" data-sound="sine" title="Dreamy Sine" aria-label="Dreamy Sine"></button>
+                <button class="sound-pad sound-pad--linear" type="button" data-sound="square" title="Soft Square" aria-label="Soft Square"></button>
+              </div>
+            </div>
+          </div>
+
+          <p
+            class="stage-poetic"
+            data-en="You can make music here. let your soul rest and have fun"
+            data-es="Puedes hacer música aquí. deja descansar tu alma y diviértete"
+          >
+            You can make music here. let your soul rest and have fun
+          </p>
+        </div>
+
+        <!-- ===============================================================
+             EXPERIMENT 02: COMMUNITY GARDEN (Dot Grid Soil Matrix + 4 Seeds)
+             =============================================================== -->
+        <div class="exp-stage" id="exp-garden" hidden>
+          <div class="stage-top">
+            <span class="stage-year">2027</span>
+            <span class="stage-status" id="garden-counter">1,284 FLOWERS PLANTED</span>
+          </div>
+
+          <div class="garden-matrix-wrap">
+            <div class="garden-matrix" id="garden-grid" aria-label="Interactive dot grid flower garden"></div>
+          </div>
+
+          <div class="garden-seed-bar">
+            <span class="seed-label" data-en="SEED" data-es="SEMILLA">SEED</span>
+            <button
+              class="seed-lucky is-active"
+              type="button"
+              data-flower="random"
+              data-en="I'm feeling lucky"
+              data-es="Voy a tener suerte"
+            >
+              I'm feeling lucky
+            </button>
+            <div class="seed-circles" id="seed-circles" role="group" aria-label="Choose flower seed"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Mobile Floating Bottom Nav -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a class="nav-pill" href="index.html" data-en="Work" data-es="Work">Work</a>
+    <a class="nav-pill" href="about.html" data-en="About" data-es="Sobre mí">About</a>
+    <a class="nav-pill" href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+  <script src="js/experiments.js"></script>
+</body>
+</html>

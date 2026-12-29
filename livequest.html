@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Livequest — Rosmari Varela</title>
+  <meta name="description" content="Livequest case study by Rosmari Varela: a mobile-first app designed to fight youth loneliness through free plans and sidequests." />
+  <link rel="icon" type="image/png" href="assets/images/cat-avatar.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="top-gradient-bar" aria-hidden="true"></div>
+
+  <!-- Mobile Sticky Header -->
+  <header class="mobile-header">
+    <a class="mobile-brand" href="index.html">
+      <div class="cat-avatar">
+        <img src="assets/images/cat-avatar.png" alt="Rosmari cat logo" onerror="this.style.display='none'" />
+      </div>
+      <div>
+        <p class="brand-name">Rosmari Varela</p>
+        <p class="brand-role">Product designer / creative</p>
+      </div>
+    </a>
+    <div class="mobile-utils">
+      <button class="util-btn" data-lang-toggle type="button" aria-label="Toggle language">EN</button>
+      <button class="util-btn" data-theme-toggle type="button" aria-label="Switch theme">☾</button>
+    </div>
+  </header>
+
+  <div class="portfolio-shell">
+    <!-- Desktop Sidebar con TOC -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="location-line" data-en="MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY" data-es="MADRID, ES &nbsp;|&nbsp; PROBABLEMENTE SOLEADO">MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY</div>
+
+        <a class="brand-row" href="index.html">
+          <div class="cat-avatar">
+            <img src="assets/images/cat-avatar.png" alt="Rosmari cat logo" onerror="this.style.display='none'" />
+          </div>
+          <div>
+            <p class="brand-name">Rosmari Varela</p>
+            <p class="brand-role">Product designer / creative</p>
+          </div>
+        </a>
+
+        <div class="cs-sidebar-nav">
+          <a class="back-pill" href="index.html" data-en="← Back to work" data-es="← Volver a proyectos">← Back to work</a>
+
+          <div>
+            <p class="toc-heading" data-en="On this page" data-es="En esta página">On this page</p>
+            <ul class="toc-list">
+              <li><a class="toc-link is-active" href="#why-care"><span class="toc-num">01</span><span data-en="Why should we care?" data-es="¿Por qué debería importarnos?">Why should we care?</span></a></li>
+              <li><a class="toc-link" href="#background"><span class="toc-num">02</span><span data-en="Background" data-es="Contexto">Background</span></a></li>
+              <li><a class="toc-link" href="#real-problem"><span class="toc-num">03</span><span data-en="The real problem" data-es="El problema real">The real problem</span></a></li>
+              <li><a class="toc-link" href="#constraints"><span class="toc-num">04</span><span data-en="What I could not ignore" data-es="Lo que no podía ignorar">What I could not ignore</span></a></li>
+              <li><a class="toc-link" href="#decisions"><span class="toc-num">05</span><span data-en="Decisions & visual solutions" data-es="Decisiones y soluciones visuales">Decisions &amp; visual solutions</span></a></li>
+              <li><a class="toc-link" href="#outcome"><span class="toc-num">06</span><span data-en="Outcome" data-es="Resultados">Outcome</span></a></li>
+              <li><a class="toc-link" href="#reflection"><span class="toc-num">07</span><span data-en="What I’d do differently" data-es="Qué haría distinto">What I’d do differently</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <nav class="nav-bar" aria-label="Main navigation">
+        <a class="nav-pill is-active" href="index.html" data-en="Work" data-es="Work">Work</a>
+        <a class="nav-pill" href="about.html" data-en="About" data-es="Sobre mí">About</a>
+        <a class="nav-pill" href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+        <button class="util-btn" data-lang-toggle type="button" aria-label="Toggle language">EN</button>
+        <button class="util-btn" data-theme-toggle type="button" aria-label="Switch theme">☾</button>
+      </nav>
+    </aside>
+
+    <!-- Case Study Content (EN literal + ES tus palabras exactas) -->
+    <main class="main-content">
+      <article class="case-study">
+
+        <!-- 01 · WHY SHOULD WE CARE? -->
+        <section class="cs-section" id="why-care">
+          <h1
+            class="cs-h1"
+            data-en="Livequest: an app for fighting loneliness"
+            data-es="Livequest: una app para combatir la soledad"
+          >
+            Livequest: an app for fighting loneliness
+          </h1>
+          <p
+            class="cs-lead"
+            data-en="Two-thirds of young Spaniards say they have felt lonely at some point; however, 85.7% do not take part in recreational activities due to a lack of money, time, or options. Knowing that the feeling of loneliness can last up to 3 years, why not prevent it by helping others?"
+            data-es="Dos tercios de los jóvenes españoles afirma haberse sentido solo alguna vez; sin embargo, un 85,7% no realiza actividades recreativas por falta de dinero, tiempo u opciones. Sabiendo que el sentimiento de soledad puede durar hasta 3 años, ¿por qué no evitarlo ayudando a los demás?"
+          >
+            Two-thirds of young Spaniards say they have felt lonely at some point; however, 85.7% do not take part in recreational activities due to a lack of money, time, or options. Knowing that the feeling of loneliness can last up to 3 years, why not prevent it by helping others?
+          </p>
+
+          <div class="meta-strip">
+            <div class="meta-item">
+              <span class="meta-label" data-en="Status" data-es="Estado">Status</span>
+              <span class="meta-value" data-en="Lo fi wireframes" data-es="Wireframes lo-fi">Lo fi wireframes</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label" data-en="My role" data-es="Mi rol">My role</span>
+              <span class="meta-value" data-en="Lead Product Designer" data-es="Lead Product Designer">Lead Product Designer</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label" data-en="Timeline" data-es="Duración">Timeline</span>
+              <span class="meta-value" data-en="Q2 2026 · 10 weeks" data-es="Q2 2026 · 10 semanas">Q2 2026 · 10 weeks</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label" data-en="Team" data-es="Equipo">Team</span>
+              <span class="meta-value" data-en="Just me, myself and I" data-es="Solo yo">Just me, myself and I</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label" data-en="Product" data-es="Producto">Product</span>
+              <span class="meta-value" data-en="Personal project" data-es="Proyecto personal">Personal project</span>
+            </div>
+          </div>
+
+          <!-- Hero Wireframes -->
+          <div class="visual-stage">
+            <div class="phones-row">
+              <div class="phone-slot">
+                <img src="assets/images/livequest/hero-1.png" alt="Livequest sidequests map" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                <span>assets/images/livequest/hero-1.png</span>
+              </div>
+              <div class="phone-slot">
+                <img src="assets/images/livequest/hero-2.png" alt="Livequest explore plans" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                <span>assets/images/livequest/hero-2.png</span>
+              </div>
+              <div class="phone-slot">
+                <img src="assets/images/livequest/hero-3.png" alt="Livequest communities" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                <span>assets/images/livequest/hero-3.png</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="eyebrow" data-en="WHY SHOULD WE CARE?" data-es="¿POR QUÉ DEBERÍA IMPORTARNOS?">WHY SHOULD WE CARE?</p>
+
+          <div class="big-stats">
+            <div class="stat-item">
+              <span class="stat-num">100/h</span>
+              <p class="stat-desc" data-en="deaths directly linked to loneliness (WHO)" data-es="muertes directamente relacionadas con la soledad (OMS)">deaths directly linked to loneliness (WHO)</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-en="1 in 4" data-es="1 de cada 4">1 in 4</span>
+              <p class="stat-desc" data-en="young Spaniards feel lonely right now (SoledadES, 2024)" data-es="jóvenes españoles se siente solo ahora mismo (SoledadES, 2024)">young Spaniards feel lonely right now (SoledadES, 2024)</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-en="85.7%" data-es="85,7%">85.7%</span>
+              <p class="stat-desc" data-en="do not do recreational activities due to money, time, or options" data-es="no realiza actividades recreativas por dinero, tiempo u opciones">do not do recreational activities due to money, time, or options</p>
+            </div>
+          </div>
+
+          <p
+            class="cs-prose"
+            data-en="100 deaths per hour are directly linked to loneliness (World Health Organization), while 1 in 4 young Spaniards feels lonely right now (Spanish Observatory of Unwanted Loneliness, 2024)."
+            data-es="100 muertes la hora están directamente relacionadas con la soledad (Organización Mundial de la Salud), mientras que 1 de cada 4 jóvenes españoles se siente solo ahora mismo (Observatorio Estatal de la Soledad no Deseada, 2024)."
+          >
+            100 deaths per hour are directly linked to loneliness (World Health Organization), while 1 in 4 young Spaniards feels lonely right now (Spanish Observatory of Unwanted Loneliness, 2024).
+          </p>
+          <p
+            class="cs-prose"
+            data-en="Preventing youth loneliness could avoid heartbreaking outcomes, and it is as simple as meeting up with someone in person. However, this seems to be something complex nowadays, whether due to lack of money, time, or simply not knowing where to find plans to do."
+            data-es="Prevenir el sentimiento de soledad juvenil podría evitar desenlaces desgarradores, y es tan fácil como juntarse presencialmente con alguien. Sin embargo, esto parece ser algo complejo hoy en día, ya sea por falta de dinero, tiempo, o simplemente no saber dónde encontrar planes que hacer."
+          >
+            Preventing youth loneliness could avoid heartbreaking outcomes, and it is as simple as meeting up with someone in person. However, this seems to be something complex nowadays, whether due to lack of money, time, or simply not knowing where to find plans to do.
+          </p>
+          <p class="cs-prose">
+            <strong
+              data-en="Still, all of these difficulties seem to have a solution, right?"
+              data-es="Aun así, todas estas dificultades parecen tener solución, ¿verdad?"
+            >
+              Still, all of these difficulties seem to have a solution, right?
+            </strong>
+          </p>
+        </section>
+
+        <!-- 02 · BACKGROUND -->
+        <section class="cs-section" id="background">
+          <p class="eyebrow" data-en="BACKGROUND" data-es="CONTEXTO">BACKGROUND</p>
+          <p
+            class="cs-prose"
+            data-en="This is a design project I made, ironically, in loneliness. As a designer working from home, it is somewhat difficult to have daily human contact. Maybe that was the main motivation to understand this problem."
+            data-es="Este es un proyecto de diseño que hice, irónicamente, en soledad. Como diseñadora que trabaja desde casa, es algo difícil tener contacto humano diariamente. Quizá esa fuese la principal motivación para entender este problema."
+          >
+            This is a design project I made, ironically, in loneliness. As a designer working from home, it is somewhat difficult to have daily human contact. Maybe that was the main motivation to understand this problem.
+          </p>
+          <p
+            class="cs-pull-quote"
+            data-en="No team. No PM. No dev. Just me, a hypothesis and a dream."
+            data-es="Sin equipo. Sin PM. Sin dev. Solo yo, una hipótesis y un sueño."
+          >
+            No team. No PM. No dev. Just me, a hypothesis and a dream.
+          </p>
+        </section>
+
+        <!-- 03 · THE REAL PROBLEM -->
+        <section class="cs-section" id="real-problem">
+          <div class="reading-col">
+            <div>
+              <p class="eyebrow" data-en="THE REAL PROBLEM" data-es="EL PROBLEMA REAL">THE REAL PROBLEM</p>
+              <h2
+                class="cs-h2"
+                data-en="It’s not a social skills problem, it’s an opportunities problem"
+                data-es="No es un problema de social skills, sino de oportunidades"
+              >
+                It’s not a social skills problem, it’s an opportunities problem
+              </h2>
+            </div>
+
+            <ul class="bullet-list">
+              <li
+                data-en="I started thinking about solving this problem with gamification; giving the user badges, rewards, and confetti for going out to meet people."
+                data-es="Empecé pensando en resolver este problema con gamificación; darle al usuario medallas, recompensas y confeti al salir a conocer gente."
+              >
+                I started thinking about solving this problem with gamification; giving the user badges, rewards, and confetti for going out to meet people.
+              </li>
+              <li
+                data-en="After running interviews (n=4) and surveys (n=35), I noticed the problem went further: young adults, between studying and starting their careers, barely have time to talk to others, let alone meet new people."
+                data-es="Después de hacer entrevistas (n=4) y encuestas (n=35), observé que el problema iba más allá: los jóvenes adultos, entre los estudios y el inicio de sus carreras laborales, apenas tienen tiempo para hablar con los demás, mucho menos para conocer gente."
+              >
+                After running interviews (n=4) and surveys (n=35), I noticed the problem went further: young adults, between studying and starting their careers, barely have time to talk to others, let alone meet new people.
+              </li>
+              <li
+                data-en="Besides, due to precarious situations, most prioritize not spending money when going out, which means they find few plans to attend that allow them to start conversations and forget about their responsibilities for a moment."
+                data-es="Aparte, por situaciones precarias, la mayoría prioriza no gastar dinero al salir, lo que hace que encuentren pocos planes a los que asistir que les permitan entablar conversaciones y en los que se olviden un momento de sus responsabilidades."
+              >
+                Besides, due to precarious situations, most prioritize not spending money when going out, which means they find few plans to attend that allow them to start conversations and forget about their responsibilities for a moment.
+              </li>
+            </ul>
+
+            <div class="insight-callout">
+              <span class="insight-label" data-en="☆ KEY INSIGHT" data-es="☆ HALLAZGO CLAVE">☆ KEY INSIGHT</span>
+              <p
+                class="insight-text"
+                data-en="Because of this, more than 80% of respondents find it very hard to meet new people, some knowing how to start a conversation and others not so much; this indicates it is not so much a social skills problem, but an opportunities problem."
+                data-es="Por esto, a más de un 80% de los encuestados le cuesta mucho conocer gente nueva, algunos sabiendo entablar conversación y otros no tanto; esto indica que no es tanto un problema de social skills, sino de oportunidades."
+              >
+                Because of this, more than 80% of respondents find it very hard to meet new people, some knowing how to start a conversation and others not so much; this indicates it is not so much a social skills problem, but an opportunities problem.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 04 · WHAT I COULD NOT IGNORE -->
+        <section class="cs-section" id="constraints">
+          <p class="eyebrow" data-en="WHAT I COULD NOT IGNORE" data-es="LO QUE NO PODÍA IGNORAR">WHAT I COULD NOT IGNORE</p>
+          <h2
+            class="cs-h2"
+            data-en="Mobile-first and free, quick, and fun plans"
+            data-es="Mobile-first y planes gratuitos, rápidos y divertidos"
+          >
+            Mobile-first and free, quick, and fun plans
+          </h2>
+          <p
+            class="cs-prose"
+            data-en="Since the problem lies in connecting young people with others, the result has to be mobile-first: around 95.6% of young people over 15 own a smartphone (Spanish National Statistics Institute, 2026). The format must be something you always carry with you and that lets you move toward a place."
+            data-es="Como el problema reside en conectar jóvenes con otros, el resultado debe ser mobile-first: cerca del 95,6% de los jóvenes mayores de 15 años tiene teléfonos inteligentes (Instituto Nacional de Estadística, 2026). El formato debe ser algo que lleves encima siempre y te permita desplazarte hacia un lugar."
+          >
+            Since the problem lies in connecting young people with others, the result has to be mobile-first: around 95.6% of young people over 15 own a smartphone (Spanish National Statistics Institute, 2026). The format must be something you always carry with you and that lets you move toward a place.
+          </p>
+          <p
+            class="cs-prose"
+            data-en="Also, the plans they find should mostly be free, so the average user can attend them. It is not enough to just make a group workshops app; they have to be free, quick, and, if possible, fun plans."
+            data-es="Además, los planes que encuentren deben ser en su mayoría gratuitos, para que el usuario común pueda asistir a ellos. No vale simplemente con hacer una app de talleres grupales; deben ser planes gratuitos, rápidos y, si es posible, divertidos."
+          >
+            Also, the plans they find should mostly be free, so the average user can attend them. It is not enough to just make a group workshops app; they have to be free, quick, and, if possible, fun plans.
+          </p>
+        </section>
+
+        <!-- 05 · DECISIONS & VISUAL SOLUTIONS -->
+        <section class="cs-section" id="decisions">
+          <div>
+            <p class="eyebrow" data-en="WHAT I REJECTED, WHAT I CHOSE, AND WHY" data-es="QUÉ DESCARTÉ, QUÉ ELEGÍ Y POR QUÉ">WHAT I REJECTED, WHAT I CHOSE, AND WHY</p>
+            <h2 class="cs-h2" data-en="Decisions & Visual Solutions" data-es="Decisiones y soluciones visuales">Decisions &amp; Visual Solutions</h2>
+          </div>
+
+          <!-- Decision 01 -->
+          <div class="decision-block">
+            <div class="decision-copy">
+              <p class="eyebrow" data-en="DECISION 01" data-es="DECISIÓN 01">DECISION 01</p>
+              <h3
+                class="cs-h3"
+                data-en="Sidequests: plans to have fun and help others"
+                data-es="Sidequests: planes para divertirse y ayudar a otros"
+              >
+                Sidequests: plans to have fun and help others
+              </h3>
+              <p
+                class="cs-prose"
+                data-en="Creating an app to look for plans and socialize is something that, honestly, I could not do better than Meetup or another company with years in the sector. The only new thing I could contribute in this aspect were tags to search for free events, that’s it."
+                data-es="Crear una app para buscar planes y socializar es algo que, sinceramente, no podría hacer mejor que Meetup o alguna otra empresa con años en el sector. Lo único nuevo que podía aportar en este aspecto eran tags para buscar eventos gratuitos, that’s it."
+              >
+                Creating an app to look for plans and socialize is something that, honestly, I could not do better than Meetup or another company with years in the sector. The only new thing I could contribute in this aspect were tags to search for free events, that’s it.
+              </p>
+              <p
+                class="cs-prose"
+                data-en="That’s why, apart from adding plans to do, I thought adding express volunteering could help the user improve their mood and sense of belonging, according to data seen in the research. That’s how sidequests were born: quick, different, no-strings-attached plans to meet people and get out of your comfort zone, even helping others while helping yourself."
+                data-es="Por eso, aparte de añadir planes que hacer, pensé que añadir voluntariado exprés podía ayudar al usuario a mejorar su estado de ánimo y pertenencia, según datos vistos en la investigación. Así nacen las sidequests: planes rápidos, diferentes y sin compromiso para conocer gente y salir de la zona de confort, incluso ayudando a los demás mientras te ayudas a ti mismo."
+              >
+                That’s why, apart from adding plans to do, I thought adding express volunteering could help the user improve their mood and sense of belonging, according to data seen in the research. That’s how sidequests were born: quick, different, no-strings-attached plans to meet people and get out of your comfort zone, even helping others while helping yourself.
+              </p>
+              <p
+                class="cs-prose"
+                data-en="I chose to keep a bit of gamification in this aspect, mainly because it’s a word we young people know: what do you do with your life besides working, studying, and house chores? Something playful, “unnecessary” in a way, and low-stress. A sidequest."
+                data-es="Elegí mantener un poco la gamificación en este aspecto, sobre todo porque es una palabra que los jóvenes conocemos: ¿qué haces con tu vida aparte de trabajar, estudiar y tus labores del hogar? Algo lúdico, “innecesario” en cierto sentido, y poco estresante. Una sidequest."
+              >
+                I chose to keep a bit of gamification in this aspect, mainly because it’s a word we young people know: what do you do with your life besides working, studying, and house chores? Something playful, “unnecessary” in a way, and low-stress. A sidequest.
+              </p>
+            </div>
+            <div class="visual-stage">
+              <div class="phones-row">
+                <div class="phone-slot">
+                  <img src="assets/images/livequest/flow1-1.png" alt="Onboarding survey" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                  <span>livequest/flow1-1.png</span>
+                </div>
+                <div class="phone-slot">
+                  <img src="assets/images/livequest/flow1-2.png" alt="Proximity map" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                  <span>livequest/flow1-2.png</span>
+                </div>
+                <div class="phone-slot">
+                  <img src="assets/images/livequest/flow1-3.png" alt="Sidequest detail" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                  <span>livequest/flow1-3.png</span>
+                </div>
+              </div>
+              <p
+                class="stage-caption"
+                data-en="Onboarding & proximity discovery: initial onboarding survey and searching for sidequests near you."
+                data-es="Onboarding & proximity discovery: encuesta inicial de onboarding y búsqueda de sidequests cerca de ti."
+              >
+                Onboarding &amp; proximity discovery: initial onboarding survey and searching for sidequests near you.
+              </p>
+            </div>
+          </div>
+
+          <!-- Decision 02 -->
+          <div class="decision-block">
+            <div class="decision-copy">
+              <p class="eyebrow" data-en="DECISION 02" data-es="DECISIÓN 02">DECISION 02</p>
+              <h3
+                class="cs-h3"
+                data-en="User safety and trust"
+                data-es="Seguridad y confianza de los usuarios"
+              >
+                User safety and trust
+              </h3>
+              <p
+                class="cs-prose"
+                data-en="Would you trust a stranger who invites you to their house to move some furniture?"
+                data-es="¿Confiarías en un desconocido que te invita a su casa a mover unos muebles?"
+              >
+                Would you trust a stranger who invites you to their house to move some furniture?
+              </p>
+              <p
+                class="cs-prose"
+                data-en="I think we would all say no. That’s why I decided to create a system that helps give users safety, based on the survey comments: sidequest hosts have a profile with reviews and comments everyone can see, there is a system that removes suspicious sidequests, and to publish a sidequest that isn’t outdoors, the host must have verified their identity first."
+                data-es="Creo que todos diríamos que no. Por eso, decidí crear un sistema que ayude a dar seguridad al usuario, basándome en los comentarios de las encuestas: que los organizadores de sidequests tengan un perfil con reviews y comentarios que todo el mundo puede ver, que haya un sistema que elimine sidequests sospechosas, y que para publicar una sidequest que no sea al aire libre, el organizador haya tenido que validar su identidad primero."
+              >
+                I think we would all say no. That’s why I decided to create a system that helps give users safety, based on the survey comments: sidequest hosts have a profile with reviews and comments everyone can see, there is a system that removes suspicious sidequests, and to publish a sidequest that isn’t outdoors, the host must have verified their identity first.
+              </p>
+              <p
+                class="cs-prose"
+                data-en="Identity verification is the most delicate topic, because it deals with sensitive user information. That’s why I decided to present two options to the user and see their opinion: one option is verifying with an ID and a selfie (very strict), and the other is verifying with a selfie and having created an outdoor sidequest with attendance and reviews. I am currently testing this in usability testing."
+                data-es="La verificación de identidad es el tema más delicado, porque juega con información sensible de los usuarios. Por eso, decidí presentar dos opciones al usuario y ver su opinión: una opción es verificar con DNI y un selfie (muy estricta), y la otra es una verificación con selfie y haber creado una sidequest outdoor con asistencia y reviews. Actualmente, estoy testando esto en usability testing."
+              >
+                Identity verification is the most delicate topic, because it deals with sensitive user information. That’s why I decided to present two options to the user and see their opinion: one option is verifying with an ID and a selfie (very strict), and the other is verifying with a selfie and having created an outdoor sidequest with attendance and reviews. I am currently testing this in usability testing.
+              </p>
+            </div>
+            <div class="visual-stage">
+              <div class="phones-row">
+                <div class="phone-slot">
+                  <img src="assets/images/livequest/flow2-1.png" alt="Profile with public reviews" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                  <span>livequest/flow2-1.png</span>
+                </div>
+                <div class="phone-slot">
+                  <img src="assets/images/livequest/flow2-2.png" alt="Verification step 1" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                  <span>livequest/flow2-2.png</span>
+                </div>
+                <div class="phone-slot">
+                  <img src="assets/images/livequest/flow2-3.png" alt="Verification step 2" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                  <span>livequest/flow2-3.png</span>
+                </div>
+              </div>
+              <p
+                class="stage-caption"
+                data-en="Safety and profile verification: public reviews inside a profile and current identity verification steps."
+                data-es="Seguridad y verificación de perfil: reseñas públicas dentro de un perfil y pasos de verificación de identidad actuales."
+              >
+                Safety and profile verification: public reviews inside a profile and current identity verification steps.
+              </p>
+            </div>
+          </div>
+
+          <!-- Decision 03 -->
+          <div class="decision-block">
+            <div class="decision-copy">
+              <p class="eyebrow" data-en="DECISION 03" data-es="DECISIÓN 03">DECISION 03</p>
+              <h3
+                class="cs-h3"
+                data-en="Neighborhood communities"
+                data-es="Comunidades de vecinos"
+              >
+                Neighborhood communities
+              </h3>
+              <p
+                class="cs-prose"
+                data-en="In the interviews I noticed a common pattern: people tend to trust their neighbors to ask for help if they don’t have access to anyone else, even though some don’t know them. Because of this, I added an option to create neighborhood communities, or groups: they can be public or private (accessed by invite or search) and there is a chat to share questions or photos with other neighbors/peers."
+                data-es="En las entrevistas noté un patrón común: la gente tiende a confiar en sus vecinos para pedirles ayuda si no tienen acceso a nadie más, aunque algunos no los conocen. Por esto, añadí una opción para crear comunidades vecinales, o grupos: pueden ser públicos o privados (se accede por invitación o búsqueda) y hay un chat donde compartir dudas o fotos con los demás vecinos/compañeros."
+              >
+                In the interviews I noticed a common pattern: people tend to trust their neighbors to ask for help if they don’t have access to anyone else, even though some don’t know them. Because of this, I added an option to create neighborhood communities, or groups: they can be public or private (accessed by invite or search) and there is a chat to share questions or photos with other neighbors/peers.
+              </p>
+            </div>
+            <div class="visual-stage">
+              <div class="phones-row">
+                <div class="phone-slot">
+                  <img src="assets/images/livequest/flow3-1.png" alt="Publish community" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                  <span>livequest/flow3-1.png</span>
+                </div>
+                <div class="phone-slot">
+                  <img src="assets/images/livequest/flow3-2.png" alt="Create group chat" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                  <span>livequest/flow3-2.png</span>
+                </div>
+                <div class="phone-slot">
+                  <img src="assets/images/livequest/flow3-3.png" alt="Communities and chats" onload="this.parentElement.classList.add('has-img')" onerror="this.remove()" />
+                  <span>livequest/flow3-3.png</span>
+                </div>
+              </div>
+              <p
+                class="stage-caption"
+                data-en="Neighborhood communities: community wireframes where you can create communities and link them to specific chats and sidequests."
+                data-es="Comunidades de vecinos: wireframes de comunidad donde puedes crear comunidades y asociarlas a chats y sidequests específicas."
+              >
+                Neighborhood communities: community wireframes where you can create communities and link them to specific chats and sidequests.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 06 · OUTCOME -->
+        <section class="cs-section" id="outcome">
+          <div>
+            <p class="eyebrow" data-en="OUTCOME" data-es="RESULTADOS">OUTCOME</p>
+            <h2 class="cs-h2" data-en="Step-by-step validation" data-es="Validación paso a paso">Step-by-step validation</h2>
+          </div>
+
+          <div class="stepper">
+            <!-- Step 01 -->
+            <div class="step-row">
+              <div class="step-rail">
+                <span class="step-dot"></span>
+                <span class="step-num">01</span>
+              </div>
+              <div class="step-content">
+                <h3 class="step-title" data-en="Surveys and interviews" data-es="Encuestas y entrevistas">Surveys and interviews</h3>
+                <p
+                  class="cs-prose"
+                  data-en="I ran a survey with 35 participants and 4 anonymous interviews, which gave me the data to make decisions in this project."
+                  data-es="Hice una encuesta con 35 participantes y 4 entrevistas anónimas, con las que obtuve los datos para tomar decisiones en este proyecto."
+                >
+                  I ran a survey with 35 participants and 4 anonymous interviews, which gave me the data to make decisions in this project.
+                </p>
+
+                <div class="chart-wrap">
+                  <div class="chart-card">
+                    <div class="bar-row">
+                      <span class="bar-label" data-en="Sometimes" data-es="A veces">Sometimes</span>
+                      <div class="bar-line">
+                        <div class="bar-fill" style="width: 82%;"></div>
+                        <span class="bar-pct" data-en="65.7%" data-es="65,7%">65.7%</span>
+                      </div>
+                    </div>
+                    <div class="bar-row">
+                      <span class="bar-label" data-en="Very often" data-es="Muy a menudo">Very often</span>
+                      <div class="bar-line">
+                        <div class="bar-fill" style="width: 25%;"></div>
+                        <span class="bar-pct">20%</span>
+                      </div>
+                    </div>
+                    <div class="bar-row">
+                      <span class="bar-label" data-en="Rarely" data-es="Raramente">Rarely</span>
+                      <div class="bar-line">
+                        <div class="bar-fill" style="width: 14%;"></div>
+                        <span class="bar-pct" data-en="11.4%" data-es="11,4%">11.4%</span>
+                      </div>
+                    </div>
+                    <div class="bar-row">
+                      <span class="bar-label" data-en="Never" data-es="Nunca">Never</span>
+                      <div class="bar-line">
+                        <div class="bar-fill" style="width: 4%; min-width: 14px;"></div>
+                        <span class="bar-pct" data-en="2.9%" data-es="2,9%">2.9%</span>
+                      </div>
+                    </div>
+                  </div>
+                  <p
+                    class="chart-caption"
+                    data-en="Frequency of wanting to make in-person plans without managing to due to isolation or lack of options (n=35)"
+                    data-es="Frecuencia de querer hacer planes presenciales sin lograrlo por aislamiento o falta de opciones (n=35)"
+                  >
+                    Frequency of wanting to make in-person plans without managing to due to isolation or lack of options (n=35)
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 02 -->
+            <div class="step-row step-row--transition">
+              <div class="step-rail">
+                <span class="step-dot"></span>
+                <span class="step-num">02</span>
+              </div>
+              <div class="step-content">
+                <h3 class="step-title" data-en="Information architecture" data-es="Arquitectura de la información">Information architecture</h3>
+                <p
+                  class="cs-prose"
+                  data-en="Regarding information architecture, I did a card sorting with 5 users, which led me to the 4-section structure the app has."
+                  data-es="Sobre la arquitectura de la información, hice un card sorting con 5 usuarios, lo que me llevó a la estructura de 4 secciones que tiene la app."
+                >
+                  Regarding information architecture, I did a card sorting with 5 users, which led me to the 4-section structure the app has.
+                </p>
+
+                <div class="ia-card">
+                  <p class="eyebrow" data-en="CARD SORTING (N=5)  →  4 APP SECTIONS" data-es="CARD SORTING (N=5)  →  4 SECCIONES DE LA APP">CARD SORTING (N=5) &nbsp;→&nbsp; 4 APP SECTIONS</p>
+                  <div class="ia-grid">
+                    <div class="ia-tab">
+                      <p class="ia-tab-title" data-en="Explore" data-es="Explorar">Explore</p>
+                      <ul>
+                        <li data-en="· Nearby map" data-es="· Mapa cercano">· Nearby map</li>
+                        <li data-en="· Free plans" data-es="· Planes gratis">· Free plans</li>
+                        <li data-en="· Sidequests feed" data-es="· Feed sidequests">· Sidequests feed</li>
+                      </ul>
+                    </div>
+                    <div class="ia-tab">
+                      <p class="ia-tab-title" data-en="Create" data-es="Crear">Create</p>
+                      <ul>
+                        <li data-en="· Outdoor plan" data-es="· Plan outdoor">· Outdoor plan</li>
+                        <li data-en="· Indoor verification" data-es="· Verificación indoor">· Indoor verification</li>
+                        <li data-en="· Spots & date" data-es="· Plazas y fecha">· Spots &amp; date</li>
+                      </ul>
+                    </div>
+                    <div class="ia-tab">
+                      <p class="ia-tab-title" data-en="Communities" data-es="Comunidades">Communities</p>
+                      <ul>
+                        <li data-en="· Neighborhood groups" data-es="· Grupos vecinales">· Neighborhood groups</li>
+                        <li data-en="· Public / private" data-es="· Público / privado">· Public / private</li>
+                        <li data-en="· Chat & questions" data-es="· Chat y dudas">· Chat &amp; questions</li>
+                      </ul>
+                    </div>
+                    <div class="ia-tab">
+                      <p class="ia-tab-title" data-en="Profile" data-es="Perfil">Profile</p>
+                      <ul>
+                        <li data-en="· Public reviews" data-es="· Reseñas públicas">· Public reviews</li>
+                        <li data-en="· History" data-es="· Historial">· History</li>
+                        <li data-en="· ID verification" data-es="· Verificación ID">· ID verification</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 03 -->
+            <div class="step-row step-row--pending">
+              <div class="step-rail">
+                <span class="step-dot"></span>
+                <span class="step-num">03</span>
+              </div>
+              <div class="step-content">
+                <h3 class="step-title" data-en="Usability testing and high fidelity" data-es="Usability testing y high fidelity">Usability testing and high fidelity</h3>
+                <p
+                  class="cs-prose"
+                  data-en="The next step is to run usability testing with 5 users, to detect visual friction and move on to the high-fidelity mockups."
+                  data-es="El siguiente paso es hacer usability testing con 5 usuarios, para detectar fricciones visuales y poder pasar a los high fidelity mockups."
+                >
+                  The next step is to run usability testing with 5 users, to detect visual friction and move on to the high-fidelity mockups.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 07 · WHAT I'D DO DIFFERENTLY -->
+        <section class="cs-section" id="reflection">
+          <p class="eyebrow" data-en="WHAT I’D DO DIFFERENTLY" data-es="QUÉ HARÍA DISTINTO">WHAT I’D DO DIFFERENTLY</p>
+          <h2 class="cs-h2" data-en="I almost built a Meetup 2.0." data-es="Casi construyo un Meetup 2.0.">I almost built a Meetup 2.0.</h2>
+          <p
+            class="cs-prose"
+            data-en="After user research, I realized their problems are not simply on a few screens, but in their own personal lives. That’s why Livequest adapts to all the difficulties that came up during research."
+            data-es="Después de la investigación con usuarios, me di cuenta que sus problemas no están simplemente en unas pantallas, sino en sus propias vidas personales. Por eso, Livequest se adapta a todas las dificultades que surgieron durante la investigación."
+          >
+            After user research, I realized their problems are not simply on a few screens, but in their own personal lives. That’s why Livequest adapts to all the difficulties that came up during research.
+          </p>
+          <p
+            class="cs-prose"
+            data-en="Even though there is an activity search, like in other apps, Livequest sets itself apart by trying to solve young people’s financial and time difficulties, while also helping them build neighborhood communities and meet new people."
+            data-es="A pesar de que haya búsqueda de actividades, como en otras aplicaciones, Livequest se diferencia por intentar solventar las dificultades económicas y temporales de los jóvenes, además de ayudarles a crear comunidades vecinales y conocer gente nueva."
+          >
+            Even though there is an activity search, like in other apps, Livequest sets itself apart by trying to solve young people’s financial and time difficulties, while also helping them build neighborhood communities and meet new people.
+          </p>
+          <p
+            class="cs-prose"
+            data-en="The last thing left to wrap up the project is running usability testing to solve 8 open questions I have, the most important of which is learning people’s opinion on the verification system. After that, I’ll be able to call the project finished."
+            data-es="Lo último que me falta para dar por terminado el proyecto es hacer usability testing para solucionar 8 dudas pendientes que tengo, de las cuales la más importante es conocer la opinión sobre el sistema de verificación. Posteriormente, podré dar el proyecto por finalizado."
+          >
+            The last thing left to wrap up the project is running usability testing to solve 8 open questions I have, the most important of which is learning people’s opinion on the verification system. After that, I’ll be able to call the project finished.
+          </p>
+          <p
+            class="cs-prose"
+            data-en="If I had to start over, I would focus first on figuring out what I can bring to the user before researching a hypothesis that might turn out wrong."
+            data-es="Si tuviese que volver a empezar, me centraría en resolver primero qué puedo aportar al usuario antes que investigar sobre una hipótesis que podría ser errónea."
+          >
+            If I had to start over, I would focus first on figuring out what I can bring to the user before researching a hypothesis that might turn out wrong.
+          </p>
+          <p
+            class="cs-pull-quote"
+            data-en="The most important thing I designed was, simply, an 11-question survey."
+            data-es="Lo más importante que diseñé fue, simplemente, una encuesta de 11 preguntas."
+          >
+            The most important thing I designed was, simply, an 11-question survey.
+          </p>
+
+          <div class="cs-footer">
+            <a class="btn-soft" href="index.html" data-en="← Back to all projects" data-es="← Volver a todos los proyectos">← Back to all projects</a>
+            <a class="btn-primary" href="postcard-ds.html" data-en="Next project: Postcard DS →" data-es="Siguiente proyecto: Postcard DS →">Next project: Postcard DS →</a>
+          </div>
+        </section>
+
+      </article>
+    </main>
+  </div>
+
+  <!-- Mobile Floating Bottom Nav -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a class="nav-pill is-active" href="index.html" data-en="Work" data-es="Work">Work</a>
+    <a class="nav-pill" href="about.html" data-en="About" data-es="Sobre mí">About</a>
+    <a class="nav-pill" href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

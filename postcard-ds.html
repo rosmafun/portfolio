@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Postcard DS — Rosmari Varela</title>
+  <meta name="description" content="Postcard DS — password-protected email design system case study by Rosmari Varela." />
+  <link rel="icon" type="image/png" href="assets/images/cat-avatar.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="is-ds-locked">
+  <div class="top-gradient-bar" aria-hidden="true"></div>
+
+  <!-- Mobile Sticky Header -->
+  <header class="mobile-header">
+    <a class="mobile-brand" href="index.html">
+      <div class="cat-avatar">
+        <img src="assets/images/cat-avatar.png" alt="Rosmari cat logo" onerror="this.style.display='none'" />
+      </div>
+      <div>
+        <p class="brand-name">Rosmari Varela</p>
+        <p class="brand-role">Product designer / creative</p>
+      </div>
+    </a>
+    <div class="mobile-utils">
+      <button class="util-btn" data-lang-toggle type="button" aria-label="Toggle language">EN</button>
+      <button class="util-btn" data-theme-toggle type="button" aria-label="Switch theme">☾</button>
+    </div>
+  </header>
+
+  <div class="portfolio-shell">
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="location-line" data-en="MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY" data-es="MADRID, ES &nbsp;|&nbsp; PROBABLEMENTE SOLEADO">MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY</div>
+
+        <a class="brand-row" href="index.html">
+          <div class="cat-avatar">
+            <img src="assets/images/cat-avatar.png" alt="Rosmari cat logo" onerror="this.style.display='none'" />
+          </div>
+          <div>
+            <p class="brand-name">Rosmari Varela</p>
+            <p class="brand-role">Product designer / creative</p>
+          </div>
+        </a>
+
+        <!-- Visible mientras está bloqueado (igual que tu pantalla Lock de Figma) -->
+        <div class="ds-locked-bio" id="ds-locked-bio">
+          <p
+            class="brand-bio"
+            data-en="I love playing with complex ideas through design; crafting creative solutions that feel like they've always been there."
+            data-es="Me encanta jugar con ideas complejas a través del diseño; creando soluciones que parecen haber estado siempre ahí."
+          >
+            I love playing with complex ideas through design; crafting creative solutions that feel like they've always been there.
+          </p>
+
+          <a class="experiments-pill" href="experiments.html">
+            <span class="pill-icon" aria-hidden="true">★</span>
+            <span>Experiments</span>
+            <span class="pill-sub" data-en="· want to play? ↗" data-es="· ¿jugamos? ↗">· want to play? ↗</span>
+          </a>
+        </div>
+
+        <div class="cs-sidebar-nav">
+          <a class="back-pill" href="index.html" data-en="← Back to work" data-es="← Volver a work">← Back to work</a>
+
+          <!-- Índice oculto hasta introducir la contraseña -->
+          <div id="ds-toc" hidden>
+            <p class="toc-heading" data-en="On this page" data-es="En esta página">On this page</p>
+            <ul class="toc-list">
+              <li><a class="toc-link is-active" href="#why-care"><span class="toc-num">01</span><span data-en="Why should we care?" data-es="¿Por qué debería importarnos?">Why should we care?</span></a></li>
+              <li><a class="toc-link" href="#real-problems"><span class="toc-num">02</span><span data-en="The real problems" data-es="Los problemas reales">The real problems</span></a></li>
+              <li><a class="toc-link" href="#decisions"><span class="toc-num">03</span><span data-en="Decisions" data-es="Decisiones">Decisions</span></a></li>
+              <li><a class="toc-link" href="#adoption"><span class="toc-num">04</span><span data-en="Shipping & adoption" data-es="Entrega y adopción">Shipping &amp; adoption</span></a></li>
+              <li><a class="toc-link" href="#next"><span class="toc-num">05</span><span data-en="What I’d change next" data-es="Qué cambiaría después">What I’d change next</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <nav class="nav-bar" aria-label="Main navigation">
+        <a class="nav-pill is-active" href="index.html" data-en="Work" data-es="Work">Work</a>
+        <a class="nav-pill" href="about.html" data-en="About" data-es="Sobre mí">About</a>
+        <a class="nav-pill" href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+        <button class="util-btn" data-lang-toggle type="button" aria-label="Toggle language">EN</button>
+        <button class="util-btn" data-theme-toggle type="button" aria-label="Switch theme">☾</button>
+      </nav>
+    </aside>
+
+    <!-- Main Content: Pantalla de contraseña (cifrada) -> Case study al desbloquear -->
+    <main class="main-content">
+      <section class="lock-stage" id="ds-lock-gate" aria-label="Protected case study">
+        <div class="lock-card">
+          <div class="lock-badge-row">
+            <svg class="lock-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="11" width="16" height="10" rx="2"></rect>
+              <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+            </svg>
+            <span
+              class="lock-pill"
+              data-en="PROTECTED · COMPANY DESIGN SYSTEM"
+              data-es="PROTEGIDO · DESIGN SYSTEM DE EMPRESA"
+            >
+              PROTECTED · COMPANY DESIGN SYSTEM
+            </span>
+          </div>
+
+          <div class="lock-header">
+            <h1
+              class="lock-title"
+              data-en="Postcard DS: your email, in our hands"
+              data-es="Postcard DS: tu email, en nuestras manos"
+            >
+              Postcard DS: your email, in our hands
+            </h1>
+            <p
+              class="lock-desc"
+              data-en="An email design system of 50+ components built to stop design-to-code drift across multiple company libraries. Shared as a white-label case study under password protection."
+              data-es="Un sistema de diseño de emails de más de 50 componentes creado para frenar el desajuste entre diseño y código en varias librerías de empresa. Compartido como case study white-label bajo contraseña."
+            >
+              An email design system of 50+ components built to stop design-to-code drift across multiple company libraries. Shared as a white-label case study under password protection.
+            </p>
+          </div>
+
+          <form class="lock-form" id="ds-lock-form" autocomplete="off">
+            <input
+              id="ds-password-input"
+              class="lock-input"
+              type="password"
+              inputmode="text"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="Enter password (check my CV)..."
+              data-placeholder-en="Enter password (check my CV)..."
+              data-placeholder-es="Introduce la contraseña (mira mi CV)..."
+              aria-label="Password"
+            />
+            <button
+              class="btn-primary lock-submit"
+              type="submit"
+              data-en="Unlock →"
+              data-es="Desbloquear →"
+            >
+              Unlock →
+            </button>
+          </form>
+
+          <p
+            id="ds-lock-error"
+            class="lock-error"
+            role="alert"
+            hidden
+            data-en="Incorrect password. Please try again."
+            data-es="Contraseña incorrecta. Inténtalo de nuevo."
+          >
+            Incorrect password. Please try again.
+          </p>
+
+          <p class="lock-hint">
+            <span data-en="Need access? Reach out at " data-es="¿Necesitas acceso? Escríbeme a ">Need access? Reach out at </span>
+            <button
+              id="lock-email-copy"
+              class="lock-hint-email"
+              type="button"
+              data-copy="hola@rosma.fun"
+              data-en="hola@rosma.fun"
+              data-es="hola@rosma.fun"
+            >hola@rosma.fun</button>
+            <span data-en=" and I will gladly share it." data-es=" y te la comparto encantada."> and I will gladly share it.</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- El contenido del case study se descifra en memoria solo con la contraseña correcta -->
+      <div id="ds-unlocked-content" hidden></div>
+    </main>
+  </div>
+
+  <!-- Mobile Floating Bottom Nav -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a class="nav-pill is-active" href="index.html" data-en="Work" data-es="Work">Work</a>
+    <a class="nav-pill" href="about.html" data-en="About" data-es="Sobre mí">About</a>
+    <a class="nav-pill" href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+  <script src="js/postcard-lock.js"></script>
+</body>
+</html>

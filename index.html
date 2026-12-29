@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rosmari Varela — Product designer / creative</title>
+  <meta name="description" content="Product designer & creative based in Madrid. Design systems, UX/UI, frontend craft, and interactive experiments." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Rosmari Varela — Product designer / creative" />
+  <meta property="og:description" content="I love playing with complex ideas through design; crafting creative solutions that feel like they've always been there." />
+  <meta property="og:image" content="assets/images/card-livequest.png" />
+  <link rel="icon" type="image/png" href="assets/images/cat-avatar.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="top-gradient-bar" aria-hidden="true"></div>
+
+  <!-- Mobile Sticky Header -->
+  <header class="mobile-header">
+    <a class="mobile-brand" href="index.html">
+      <div class="cat-avatar">
+        <img src="assets/images/cat-avatar.png" alt="Rosmari cat logo" onerror="this.style.display='none'" />
+      </div>
+      <div>
+        <p class="brand-name">Rosmari Varela</p>
+        <p class="brand-role">Product designer / creative</p>
+      </div>
+    </a>
+    <div class="mobile-utils">
+      <button class="util-btn" data-lang-toggle type="button" aria-label="Toggle language">EN</button>
+      <button class="util-btn" data-theme-toggle type="button" aria-label="Switch theme">☾</button>
+    </div>
+  </header>
+
+  <div class="portfolio-shell">
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="location-line" data-en="MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY" data-es="MADRID, ES &nbsp;|&nbsp; PROBABLEMENTE SOLEADO">MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY</div>
+
+        <div class="brand-row">
+          <div class="cat-avatar">
+            <img src="assets/images/cat-avatar.png" alt="Rosmari cat logo" onerror="this.style.display='none'" />
+          </div>
+          <div>
+            <h1 class="brand-name">Rosmari Varela</h1>
+            <p class="brand-role">Product designer / creative</p>
+          </div>
+        </div>
+
+        <p
+          class="brand-bio"
+          data-en="I love playing with complex ideas through design; crafting creative solutions that feel like they've always been there."
+          data-es="Me encanta jugar con ideas complejas a través del diseño; creando soluciones que parecen haber estado siempre ahí."
+        >
+          I love playing with complex ideas through design; crafting creative solutions that feel like they've always been there.
+        </p>
+
+        <a class="experiments-pill" href="experiments.html">
+          <span class="pill-icon" aria-hidden="true">★</span>
+          <span>Experiments</span>
+          <span class="pill-sub" data-en="· want to play? ↗" data-es="· ¿jugamos? ↗">· want to play? ↗</span>
+        </a>
+      </div>
+
+      <nav class="nav-bar" aria-label="Main navigation">
+        <a class="nav-pill is-active" href="index.html" data-en="Work" data-es="Work">Work</a>
+        <a class="nav-pill" href="about.html" data-en="About" data-es="Sobre mí">About</a>
+        <a class="nav-pill" href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+        <button class="util-btn" data-lang-toggle type="button" aria-label="Toggle language">EN</button>
+        <button class="util-btn" data-theme-toggle type="button" aria-label="Switch theme">☾</button>
+      </nav>
+    </aside>
+
+    <!-- Main Work Grid (los 4 case studies ya clicables) -->
+    <main class="main-content">
+      <!-- Intro móvil (visible solo <= 960px, debajo del header del gato igual que en tu Figma) -->
+      <section class="mobile-home-intro" aria-label="Intro">
+        <div class="location-line" data-en="MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY" data-es="MADRID, ES &nbsp;|&nbsp; PROBABLEMENTE SOLEADO">MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY</div>
+        <p
+          class="brand-bio"
+          data-en="I love playing with complex ideas through design; crafting creative solutions that feel like they've always been there."
+          data-es="Me encanta jugar con ideas complejas a través del diseño; creando soluciones que parecen haber estado siempre ahí."
+        >
+          I love playing with complex ideas through design; crafting creative solutions that feel like they've always been there.
+        </p>
+        <a class="experiments-pill" href="experiments.html">
+          <span class="pill-icon" aria-hidden="true">★</span>
+          <span>Experiments</span>
+          <span class="pill-sub" data-en="· want to play? ↗" data-es="· ¿jugamos? ↗">· want to play? ↗</span>
+        </a>
+      </section>
+
+      <section class="projects-grid" aria-label="Selected projects">
+        <!-- 1. LIVEQUEST -->
+        <a class="project-card project-card--clickable" href="livequest.html">
+          <div class="project-thumb project-thumb--livequest">
+            <img src="assets/images/card-livequest.png" alt="Livequest app preview" onerror="this.style.display='none'" />
+          </div>
+          <div>
+            <h2 class="project-title" data-en="Livequest: an app for fighting loneliness" data-es="Livequest: una app para combatir la soledad">Livequest: an app for fighting loneliness</h2>
+            <p class="project-tags">UX/UI &nbsp;·&nbsp; MOBILE APP &nbsp;·&nbsp; 2026</p>
+          </div>
+        </a>
+
+        <!-- 2. POSTCARD DS -->
+        <a class="project-card project-card--clickable" href="postcard-ds.html">
+          <div class="project-thumb project-thumb--postcard">
+            <img src="assets/images/card-postcard.jpg" alt="Postcard DS preview" onerror="this.style.display='none'" />
+          </div>
+          <div>
+            <h2 class="project-title" data-en="Postcard DS: your email, in our hands" data-es="Postcard DS: tu email, en nuestras manos">Postcard DS: your email, in our hands</h2>
+            <p class="project-tags">DESIGN SYSTEM &nbsp;·&nbsp; EMAIL DESIGN &nbsp;·&nbsp; 2026</p>
+          </div>
+        </a>
+
+        <!-- 3. MUSICALBITS -->
+        <a class="project-card project-card--clickable" href="musicalbits.html">
+          <div class="project-thumb project-thumb--musical">
+            <img src="assets/images/card-musicalbits.png" alt="MusicalBits preview" onerror="this.style.display='none'" />
+          </div>
+          <div>
+            <h2 class="project-title" data-en="Do you want to make music? Try MusicalBits" data-es="¿Quieres hacer música? Prueba MusicalBits">Do you want to make music? Try MusicalBits</h2>
+            <p class="project-tags">UX/UI &nbsp;·&nbsp; WEBSITE &nbsp;·&nbsp; 2026</p>
+          </div>
+        </a>
+
+        <!-- 4. FEMININE FAMINE -->
+        <a class="project-card project-card--clickable" href="feminine-famine.html">
+          <div class="project-thumb project-thumb--feminine">
+            <img src="assets/images/card-feminine-famine.jpg" alt="Feminine Famine artbook preview" onerror="this.style.display='none'" />
+          </div>
+          <div>
+            <h2 class="project-title" data-en="Feminine Famine: About mental health" data-es="Feminine Famine: Sobre salud mental">Feminine Famine: About mental health</h2>
+            <p class="project-tags">2D ANIMATION &amp; ILLUSTRATION &nbsp;·&nbsp; EDITORIAL &nbsp;·&nbsp; 2025</p>
+          </div>
+        </a>
+      </section>
+    </main>
+  </div>
+
+  <!-- Mobile Floating Bottom Nav -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a class="nav-pill is-active" href="index.html" data-en="Work" data-es="Work">Work</a>
+    <a class="nav-pill" href="about.html" data-en="About" data-es="Sobre mí">About</a>
+    <a class="nav-pill" href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Rosmari Varela</title>
+  <meta name="description" content="Say hi to Rosmari Varela — email, LinkedIn, Instagram, and downloadable CV." />
+  <link rel="icon" type="image/png" href="assets/images/cat-avatar.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="top-gradient-bar" aria-hidden="true"></div>
+
+  <!-- Mobile Sticky Header -->
+  <header class="mobile-header">
+    <a class="mobile-brand" href="index.html">
+      <div class="cat-avatar">
+        <img src="assets/images/cat-avatar.png" alt="Rosmari cat logo" onerror="this.style.display='none'" />
+      </div>
+      <div>
+        <p class="brand-name">Rosmari Varela</p>
+        <p class="brand-role">Product designer / creative</p>
+      </div>
+    </a>
+    <div class="mobile-utils">
+      <button class="util-btn" data-lang-toggle type="button" aria-label="Toggle language">EN</button>
+      <button class="util-btn" data-theme-toggle type="button" aria-label="Switch theme">☾</button>
+    </div>
+  </header>
+
+  <div class="portfolio-shell">
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="location-line" data-en="MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY" data-es="MADRID, ES &nbsp;|&nbsp; PROBABLEMENTE SOLEADO">MADRID, ES &nbsp;|&nbsp; PROBABLY SUNNY</div>
+
+        <a class="brand-row" href="index.html">
+          <div class="cat-avatar">
+            <img src="assets/images/cat-avatar.png" alt="Rosmari cat logo" onerror="this.style.display='none'" />
+          </div>
+          <div>
+            <p class="brand-name">Rosmari Varela</p>
+            <p class="brand-role">Product designer / creative</p>
+          </div>
+        </a>
+
+        <p
+          class="brand-bio"
+          data-en="I love playing with complex ideas through design; crafting creative solutions that feel like they've always been there."
+          data-es="Me encanta jugar con ideas complejas a través del diseño; creando soluciones que parecen haber estado siempre ahí."
+        >
+          I love playing with complex ideas through design; crafting creative solutions that feel like they've always been there.
+        </p>
+
+        <a class="experiments-pill" href="experiments.html">
+          <span class="pill-icon" aria-hidden="true">★</span>
+          <span>Experiments</span>
+          <span class="pill-sub" data-en="· want to play? ↗" data-es="· ¿jugamos? ↗">· want to play? ↗</span>
+        </a>
+      </div>
+
+      <nav class="nav-bar" aria-label="Main navigation">
+        <a class="nav-pill" href="index.html" data-en="Work" data-es="Work">Work</a>
+        <a class="nav-pill" href="about.html" data-en="About" data-es="Sobre mí">About</a>
+        <a class="nav-pill is-active" href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+        <button class="util-btn" data-lang-toggle type="button" aria-label="Toggle language">EN</button>
+        <button class="util-btn" data-theme-toggle type="button" aria-label="Switch theme">☾</button>
+      </nav>
+    </aside>
+
+    <!-- Main Contact Content (sincronizado 1:1 con tu Figma, sin caja de flores) -->
+    <main class="main-content">
+      <div class="contact-layout">
+        <div class="contact-header">
+          <h1 class="cs-h1" data-en="Say hi! :)" data-es="¡Di hola! :)">
+            Say hi! :)
+          </h1>
+          <p
+            class="cs-prose contact-intro"
+            data-en="I'm always open to hearing about digital products, how your day went, what the weather's like in your city, or seeing pictures of your cat."
+            data-es="Siempre estoy abierta a hablar de productos digitales, de cómo te ha ido el día, qué tiempo hace en tu ciudad o ver fotos de tu gato."
+          >
+            I'm always open to hearing about digital products, how your day went, what the weather's like in your city, or seeing pictures of your cat.
+          </p>
+        </div>
+
+        <div class="contact-list">
+          <div class="contact-row">
+            <span class="contact-channel">EMAIL</span>
+            <button
+              class="contact-handle contact-handle--copy"
+              type="button"
+              data-copy="hola@rosma.fun"
+              data-copy-target="email-copy-action"
+              aria-label="Copy email address hola@rosma.fun"
+            >
+              hola@rosma.fun
+            </button>
+            <button
+              id="email-copy-action"
+              class="contact-action"
+              type="button"
+              data-copy="hola@rosma.fun"
+              data-en="COPY EMAIL ↗"
+              data-es="COPIAR EMAIL ↗"
+            >
+              COPY EMAIL ↗
+            </button>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-channel">LINKEDIN</span>
+            <a
+              class="contact-handle"
+              href="https://www.linkedin.com/in/rosmarivarela/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              linkedin.com/in/rosmarivarela
+            </a>
+            <a
+              class="contact-action"
+              href="https://www.linkedin.com/in/rosmarivarela/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-en="CONNECT ↗"
+              data-es="CONECTAR ↗"
+            >
+              CONNECT ↗
+            </a>
+          </div>
+
+          <div class="contact-row">
+            <span class="contact-channel">INSTAGRAM</span>
+            <a
+              class="contact-handle"
+              href="https://www.instagram.com/rosma.fun/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              @rosma.fun
+            </a>
+            <a
+              class="contact-action"
+              href="https://www.instagram.com/rosma.fun/"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-en="FOLLOW ↗"
+              data-es="SEGUIR ↗"
+            >
+              FOLLOW ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-cv-wrap">
+          <a
+            class="btn-primary"
+            href="assets/cv/EN%20%C2%B7%20CV%202027%20%E2%80%94%20Rosmari%20Varela.pdf"
+            data-href-en="assets/cv/EN%20%C2%B7%20CV%202027%20%E2%80%94%20Rosmari%20Varela.pdf"
+            data-href-es="assets/cv/ES%20%C2%B7%20CV%202027%20%E2%80%94%20Rosmari%20Varela.pdf"
+            download="CV-Rosmari-Varela-EN.pdf"
+            data-download-en="CV-Rosmari-Varela-EN.pdf"
+            data-download-es="CV-Rosmari-Varela-ES.pdf"
+            data-en="↓ Download CV"
+            data-es="↓ Descargar CV"
+          >
+            ↓ Download CV
+          </a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Mobile Floating Bottom Nav -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a class="nav-pill" href="index.html" data-en="Work" data-es="Work">Work</a>
+    <a class="nav-pill" href="about.html" data-en="About" data-es="Sobre mí">About</a>
+    <a class="nav-pill is-active" href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
